@@ -56,5 +56,8 @@ TypeScript · Python · React · Next.js · Node.js · FastAPI · PostgreSQL · 
 <img src="https://ghchart.rshah.org/7C3AED/SyedMoin-lab" alt="Contribution graph" width="100%" />
 </p>
 <p align="center">
+<img src="https://raw.githubusercontent.com/SyedMoin-lab/SyedMoin-Lab/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
+</p>
+<p align="center">
 <img src="https://streak-stats.demolab.com?user=SyedMoin-lab&theme=dark&hide_border=true&background=0d1117&ring=7C3AED&fire=FACC15&currStreakLabel=FACC15" alt="GitHub streak" />
 </p>
