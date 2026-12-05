@@ -1,6 +1,3 @@
-<div align="center">
-
-<img width="1983" height="793" alt="Midnight Workshop of Ideas" src="https://github.com/user-attachments/assets/53a5240d-253e-4c97-8b5a-077609c3f383" />
 
 # Syed Moinuddin
 
