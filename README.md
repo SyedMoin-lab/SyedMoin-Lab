@@ -48,16 +48,37 @@ I build AI products end to end, from the screen people use to the servers it run
 
 ## 🛠️ Stack
 
-TypeScript · Python · React · Next.js · Node.js · FastAPI · PostgreSQL · AWS · Cloudflare · LangChain · Vercel AI SDK · MCP · Claude Code
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,react,nextjs,nodejs,express,fastapi,tailwind&perline=11" alt="Languages and frameworks" />
+<br/>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,supabase,aws,docker,cloudflare,vercel,githubactions,git&perline=11" alt="Data and infrastructure" />
+</p>
+
+| Area | Tools |
+|---|---|
+| **Languages** | TypeScript · JavaScript · Python · Go · SQL · Rust |
+| **Frontend** | React · Next.js · React Native (Expo) · Tailwind CSS · shadcn/ui · Recharts |
+| **Backend** | Node.js · Express · Hono · FastAPI · REST and streaming APIs |
+| **Data** | PostgreSQL · pgvector · MongoDB · Redis · Kafka · Supabase · Strapi |
+| **AI** | AI agents · MCP servers · RAG · LLM-as-judge evals · LangChain · LangGraph · Langfuse · Vercel AI SDK · Google GenAI SDK |
+| **Models** | Claude · OpenAI · Gemini · Groq · OpenRouter · Ollama (local) |
+| **Testing** | Playwright · Selenium · Jest · Vitest · Pytest |
+| **Infra** | AWS (EC2, ECS, S3, Lambda) · Docker · Cloudflare · Vercel · GitHub Actions |
+| **Workflow** | Claude Code · Cursor · Codex · custom AI rules and skills |
 
 ## 📈 Activity
 
 <p align="center">
 <img src="https://ghchart.rshah.org/7C3AED/SyedMoin-lab" alt="Contribution graph" width="100%" />
 </p>
-<p align="center">
-<img src="https://raw.githubusercontent.com/SyedMoin-lab/SyedMoin-Lab/output/snake.svg" alt="Snake eating my contribution graph" width="100%" />
-</p>
+
+**Pull requests by project** (live counts)
+
+| Project | Opened | Merged | In review |
+|---|---|---|---|
+| [Optics Framework](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab) · MOZARK | <img src="https://img.shields.io/github/issues-search?query=repo%3Amozarkai/optics-framework%20is%3Apr%20author%3ASyedMoin-lab&label=opened&style=flat-square&color=7C3AED&labelColor=1F2937" alt="opened" /> | <img src="https://img.shields.io/github/issues-search?query=repo%3Amozarkai/optics-framework%20is%3Apr%20author%3ASyedMoin-lab%20is%3Amerged&label=merged&style=flat-square&color=16A34A&labelColor=1F2937" alt="merged" /> | <img src="https://img.shields.io/github/issues-search?query=repo%3Amozarkai/optics-framework%20is%3Apr%20author%3ASyedMoin-lab%20is%3Aopen&label=in%20review&style=flat-square&color=CA8A04&labelColor=1F2937" alt="in review" /> |
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus/pulls?q=is%3Apr+author%3ASyedMoin-lab) · Akon Labs (YC S26) | <img src="https://img.shields.io/github/issues-search?query=repo%3Aabhigyanpatwari/GitNexus%20is%3Apr%20author%3ASyedMoin-lab&label=opened&style=flat-square&color=7C3AED&labelColor=1F2937" alt="opened" /> | <img src="https://img.shields.io/github/issues-search?query=repo%3Aabhigyanpatwari/GitNexus%20is%3Apr%20author%3ASyedMoin-lab%20is%3Amerged&label=merged&style=flat-square&color=16A34A&labelColor=1F2937" alt="merged" /> | <img src="https://img.shields.io/github/issues-search?query=repo%3Aabhigyanpatwari/GitNexus%20is%3Apr%20author%3ASyedMoin-lab%20is%3Aopen&label=in%20review&style=flat-square&color=CA8A04&labelColor=1F2937" alt="in review" /> |
+
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=SyedMoin-lab&theme=dark&hide_border=true&background=0d1117&ring=7C3AED&fire=FACC15&currStreakLabel=FACC15" alt="GitHub streak" />
 </p>
