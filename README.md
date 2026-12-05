@@ -27,6 +27,27 @@ I build complete products, from the screen people use to the servers it runs on.
 - <img src="https://api.iconify.design/hugeicons/document-validation.svg?color=%23FFFFFF" width="18" height="18" alt="" /> Built a **documentation agent** that writes and versions docs across **28 connected applications**
 - <img src="https://api.iconify.design/hugeicons/global.svg?color=%23FFFFFF" width="18" height="18" alt="" /> Shipped work for clients in the **US** and India across **legal, healthcare, real estate and e-commerce**
 
+## <img src="https://api.iconify.design/hugeicons/git-merge.svg?color=%23FFFFFF" width="24" height="24" alt="" /> Open Source
+
+Fixes and features in open-source developer tools, reviewed and merged by their maintainers.
+
+<p>
+<img src="https://img.shields.io/badge/3-merged%20pull%20requests-7C3AED?style=for-the-badge&labelColor=FACC15" alt="3 merged pull requests" />
+<img src="https://img.shields.io/badge/MOZARK-Optics%20Framework-7C3AED?style=for-the-badge&labelColor=FACC15" alt="MOZARK Optics Framework" />
+<img src="https://img.shields.io/badge/Akon%20Labs%20(YC%20S26)-GitNexus-7C3AED?style=for-the-badge&labelColor=FACC15" alt="Akon Labs GitNexus" />
+</p>
+
+### <img src="https://api.iconify.design/hugeicons/test-tube-01.svg?color=%23FFFFFF" width="20" height="20" alt="" /> MOZARK · [Optics Framework](https://github.com/mozarkai/optics-framework)
+Open-source test automation for web and mobile apps.
+- **Merged [#883](https://github.com/mozarkai/optics-framework/pull/883):** network response checks for web tests. A test can now check the status and JSON body of the API response behind a click, not just what the screen shows. Closed issue [#686](https://github.com/mozarkai/optics-framework/issues/686).
+- **In review:** server-sent events support, a Go Back fix and a prompt secret fix. In progress: network capture for the Selenium driver. [All my PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab)
+
+### <img src="https://api.iconify.design/hugeicons/git-branch.svg?color=%23FFFFFF" width="20" height="20" alt="" /> Akon Labs (YC S26) · [GitNexus](https://github.com/abhigyanpatwari/GitNexus)
+Code intelligence engine that maps a codebase for AI coding agents.
+- **Merged [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473):** fixed `analyze` hanging forever on large Java repos. A comment-scanning regex grew exponentially; the new scan handles 40,000 slashes in about 3 ms, where the old one couldn't finish 10,000 in a minute. Closed issue [#4447](https://github.com/abhigyanpatwari/GitNexus/issues/4447).
+- **Merged [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440):** made a flaky CI test deterministic. Closed issue [#4421](https://github.com/abhigyanpatwari/GitNexus/issues/4421).
+- **In review:** an idle timeout for graph downloads, a warning for incomplete semantic search, and progress reporting for long Move builds. [All my PRs](https://github.com/abhigyanpatwari/GitNexus/pulls?q=is%3Apr+author%3ASyedMoin-lab)
+
 ## <img src="https://api.iconify.design/hugeicons/code.svg?color=%23FFFFFF" width="24" height="24" alt="" /> What I Work On
 
 - <img src="https://api.iconify.design/hugeicons/robotic.svg?color=%23FFFFFF" width="18" height="18" alt="" /> **Agentic AI:** agents that read documents, take actions and hand anything uncertain to a person
