@@ -53,7 +53,7 @@ TypeScript · Python · React · Next.js · Node.js · FastAPI · PostgreSQL · 
 ## 📈 Activity
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SyedMoin-lab&bg_color=0d1117&color=e5e7eb&line=7C3AED&point=FACC15&area=true&area_color=7C3AED&hide_border=true&custom_title=Contributions%20in%20the%20last%2031%20days" alt="Contribution graph" width="100%" />
+<img src="https://ghchart.rshah.org/7C3AED/SyedMoin-lab" alt="Contribution graph" width="100%" />
 </p>
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=SyedMoin-lab&theme=dark&hide_border=true&background=0d1117&ring=7C3AED&fire=FACC15&currStreakLabel=FACC15" alt="GitHub streak" />
