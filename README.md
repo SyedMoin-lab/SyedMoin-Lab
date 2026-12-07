@@ -36,7 +36,7 @@ Also contributing to [SigNoz](https://github.com/SigNoz/signoz) (YC W21) and [Op
 | [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | [#883](https://github.com/mozarkai/optics-framework/pull/883): tests can check the API response behind a click, not just the screen | ✅ Merged |
 | [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | [#1613](https://github.com/mozarkai/optics-framework/pull/1613): a secret's `@:` prefix no longer leaks into browser prompts or test reports (closed my own bug report #1611) | ✅ Merged |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440): made a flaky CI test deterministic | ✅ Merged |
-| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | Server-sent events, Go Back, Selenium network capture over BiDi, dry-run checks, serve streaming, and a Python 3.13 test bug I found and filed (#1941) and more · [my PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
+| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | Server-sent events, Go Back, Selenium network capture over BiDi, dry-run checks, serve streaming, a Python 3.13 test bug I found and filed (#1941), and more · [my PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | Graph download timeout, search warning, Move build progress · [my PRs](https://github.com/abhigyanpatwari/GitNexus/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
 
 ## 🚀 Products I'm building
