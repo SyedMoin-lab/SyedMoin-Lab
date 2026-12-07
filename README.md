@@ -26,12 +26,15 @@ I build AI products end to end, from the screen people use to the servers it run
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20review&style=for-the-badge&color=FACC15&labelColor=1F2937" alt="PRs in review" />
 </p>
 
+🏆 **#14 of 48** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (Dec 7, 2026)
+
 | Project | What I did | Status |
 |---|---|---|
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473): fixed `analyze` hanging on large Java repos. The reporter confirmed it on their production codebases: one that hung for **34+ hours now finishes in about 5 minutes** | ✅ Merged |
 | [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | [#883](https://github.com/mozarkai/optics-framework/pull/883): tests can check the API response behind a click, not just the screen | ✅ Merged |
-| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473): fixed `analyze` hanging forever on large Java repos (1.25 s → 3 ms) | ✅ Merged |
+| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | [#1613](https://github.com/mozarkai/optics-framework/pull/1613): a secret's `@:` prefix no longer leaks into browser prompts or test reports (closed my own bug report #1611) | ✅ Merged |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440): made a flaky CI test deterministic | ✅ Merged |
-| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | Server-sent events, a Go Back fix, a prompt secret fix · [my PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
+| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | Server-sent events, Go Back, Selenium network capture over BiDi, dry-run checks, serve streaming and more · [my PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | Graph download timeout, search warning, Move build progress · [my PRs](https://github.com/abhigyanpatwari/GitNexus/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
 
 ## 🚀 Products I'm building
