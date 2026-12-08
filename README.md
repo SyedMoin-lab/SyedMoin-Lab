@@ -45,7 +45,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 | Project | Pull request | What it does | Merged |
 |---|---|---|---|
-| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4179](https://github.com/abhigyanpatwari/GitNexus/pull/4179) | Large graph downloads no longer fail at a fixed 120 s; they time out only when the stream goes idle | Dec 8, 2026 · 11:23 PM |
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4179](https://github.com/abhigyanpatwari/GitNexus/pull/4179) | Large graph downloads no longer fail at a fixed 120 s; they time out only when the stream goes idle. Closed [#705](https://github.com/abhigyanpatwari/GitNexus/issues/705) and [#4497](https://github.com/abhigyanpatwari/GitNexus/issues/4497) | Dec 8, 2026 · 11:23 PM |
 | [Optics](https://github.com/mozarkai/optics-framework) · MOZARK | [#1613](https://github.com/mozarkai/optics-framework/pull/1613) | A secret's `@:` prefix no longer leaks into browser prompts or test reports (fixes my own bug report [#1611](https://github.com/mozarkai/optics-framework/issues/1611)) | Dec 7, 2026 · 4:58 AM |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473) | `analyze` no longer hangs on large Java repos. The reporter confirmed it on 5 production codebases: **34+ hours down to about 5 minutes** | Dec 5, 2026 · 9:20 PM |
 | [Optics](https://github.com/mozarkai/optics-framework) · MOZARK | [#883](https://github.com/mozarkai/optics-framework/pull/883) | Wait For Response: tests can check the API response behind a click, not just the screen | Dec 5, 2026 · 8:08 AM |
