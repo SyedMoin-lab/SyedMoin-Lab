@@ -1,9 +1,10 @@
+<div align="center">
 
 # Syed Moinuddin
 
 **Full-Stack & Applied AI Engineer · Bengaluru, India**
 
-I build AI products end to end, from the screen people use to the servers it runs on.
+I build products end to end: the screens people use, the APIs and data behind them, the AI in the middle, and the cloud they run on.
 
 [Portfolio](https://syedmoinuddin.com) · [LinkedIn](https://www.linkedin.com/in/syed-moinuddin106/) · [Email](mailto:syedmoinuddin106@gmail.com)
 
@@ -14,9 +15,20 @@ I build AI products end to end, from the screen people use to the servers it run
 | | |
 |---|---|
 | **Roles** | Full-Stack Engineer · Applied AI Engineer · Founding Engineer |
-| **Experience** | 3+ years shipping AI products, agents and MCP servers |
+| **Experience** | 3+ years shipping full-stack AI products, agents and MCP servers |
 | **Where** | Bengaluru (on-site or hybrid) · Remote · Open to relocating |
 | **Start** | Immediately |
+
+## 🧱 What I build, end to end
+
+| Layer | What I do | Where to see it |
+|---|---|---|
+| **Frontend** | React and Next.js apps, dashboards, UI kits | [Cortexcn](https://ui.cortexcn.dev) (listed in the shadcn/ui directory), [Data Hall Planner](https://archilabs.syedmoinuddin.com) |
+| **Backend & APIs** | Node.js and FastAPI services, REST and streaming APIs, graceful shutdown | Optics: server-sent events [#1587](https://github.com/mozarkai/optics-framework/pull/1587), HTTP MCP health checks and drain [#1608](https://github.com/mozarkai/optics-framework/pull/1608) |
+| **AI** | Agents, RAG, MCP servers, evals | Utsushi, Invar, [SuperKalam 180](https://superkalam180.syedmoinuddin.com) |
+| **Testing & QA** | Playwright, Selenium (WebDriver BiDi), pytest, mutation testing | Optics: network checks [#883](https://github.com/mozarkai/optics-framework/pull/883), Selenium capture [#1709](https://github.com/mozarkai/optics-framework/pull/1709) |
+| **Performance** | Finding and fixing what makes systems hang or slow down | GitNexus [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473): a 34+ hour hang now finishes in about 5 minutes |
+| **Infra** | AWS, Docker, CI/CD | Optics Docker health checks [#1944](https://github.com/mozarkai/optics-framework/pull/1944), multi-worker serve [#1947](https://github.com/mozarkai/optics-framework/pull/1947) |
 
 ## 🔀 Open source
 
@@ -29,21 +41,41 @@ I build AI products end to end, from the screen people use to the servers it run
 
 🏆 **#14 of 48** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (last board update: Dec 6, 2026)
 
-Also contributing to [SigNoz](https://github.com/SigNoz/signoz) (YC W21) and [OpenWork](https://github.com/different-ai/openwork) (YC S26), with first PRs in progress.
+**✅ Merged** (times in IST)
 
-| Project | What I did | Status |
-|---|---|---|
-| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473): fixed `analyze` hanging on large Java repos. The reporter confirmed it on their production codebases: one that hung for **34+ hours now finishes in about 5 minutes** | ✅ Merged |
-| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | [#883](https://github.com/mozarkai/optics-framework/pull/883): tests can check the API response behind a click, not just the screen | ✅ Merged |
-| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | [#1613](https://github.com/mozarkai/optics-framework/pull/1613): a secret's `@:` prefix no longer leaks into browser prompts or test reports (closed my own bug report #1611) | ✅ Merged |
-| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440): made a flaky CI test deterministic | ✅ Merged |
-| [Optics Framework](https://github.com/mozarkai/optics-framework) · MOZARK | In review: health checks and graceful drain for the HTTP MCP server, server-sent events for Wait For Response, Go Back across sites. In progress: Selenium hub leasing, Selenium network capture over BiDi, multi-worker `optics serve`, and fixes for 3 bugs I found and filed ([#1941](https://github.com/mozarkai/optics-framework/issues/1941), [#1949](https://github.com/mozarkai/optics-framework/issues/1949), [#1950](https://github.com/mozarkai/optics-framework/issues/1950)) · [my PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
-| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | Graph download timeout, search warning, Move build progress · [my PRs](https://github.com/abhigyanpatwari/GitNexus/pulls?q=is%3Apr+author%3ASyedMoin-lab) | 🟡 In review |
+| Project | Pull request | What it does | Merged |
+|---|---|---|---|
+| [Optics](https://github.com/mozarkai/optics-framework) · MOZARK | [#1613](https://github.com/mozarkai/optics-framework/pull/1613) | A secret's `@:` prefix no longer leaks into browser prompts or test reports (fixes my own bug report [#1611](https://github.com/mozarkai/optics-framework/issues/1611)) | Dec 7, 2026 · 4:58 AM |
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473) | `analyze` no longer hangs on large Java repos. The reporter confirmed it on 5 production codebases: **34+ hours down to about 5 minutes** | Dec 5, 2026 · 9:20 PM |
+| [Optics](https://github.com/mozarkai/optics-framework) · MOZARK | [#883](https://github.com/mozarkai/optics-framework/pull/883) | Wait For Response: tests can check the API response behind a click, not just the screen | Dec 5, 2026 · 8:08 AM |
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440) | Made a flaky CI test deterministic | Dec 4, 2026 · 8:21 PM |
+
+**👍 Approved, heading to the merge queue**
+
+| Project | Pull request | What it does | Approved |
+|---|---|---|---|
+| Optics · MOZARK | [#1587](https://github.com/mozarkai/optics-framework/pull/1587) | Wait For Response can wait for one event on a server-sent event stream | Dec 8, 2026 · 12:32 PM |
+
+**🟡 In review**
+
+| Project | Pull requests |
+|---|---|
+| Optics · MOZARK | [#1615](https://github.com/mozarkai/optics-framework/pull/1615) Go Back across sites keeps the tab · [#1608](https://github.com/mozarkai/optics-framework/pull/1608) health checks, graceful drain and metrics for the HTTP MCP server |
+| GitNexus · Akon Labs (YC S26) | [#4179](https://github.com/abhigyanpatwari/GitNexus/pull/4179) graph download timeout · [#4180](https://github.com/abhigyanpatwari/GitNexus/pull/4180) search warning · [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) Move build progress |
+
+**🛠️ In progress**
+
+| Project | Work |
+|---|---|
+| Optics · MOZARK | Selenium network capture over BiDi [#1709](https://github.com/mozarkai/optics-framework/pull/1709), Selenium hub leasing [#1922](https://github.com/mozarkai/optics-framework/pull/1922), multi-worker `optics serve` [#1947](https://github.com/mozarkai/optics-framework/pull/1947), and fixes for 4 bugs I found and filed ([#1941](https://github.com/mozarkai/optics-framework/issues/1941), [#1949](https://github.com/mozarkai/optics-framework/issues/1949), [#1950](https://github.com/mozarkai/optics-framework/issues/1950), [#2013](https://github.com/mozarkai/optics-framework/issues/2013)) · [all my PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ASyedMoin-lab) |
+| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | [#13873](https://github.com/SigNoz/signoz/pull/13873) alert links that filter on the keys behind aliased labels |
+| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | [#8132](https://github.com/different-ai/openwork/pull/8132) sign in to remote MCP apps through the v2 chat engine |
 
 ## 🚀 Products I'm building
 
-| Product | In simple terms | Link |
+| Product | In simple terms | Status |
 |---|---|---|
+| **Utsushi (写し)** | An AI twin of a manager that the manager tests and approves before employees use it. Built around a real workplace problem from a company in Japan. Python, TypeScript (Turborepo), Claude, AWS | In progress |
 | **Cortexcn** | Ready-made UI components and dashboard kits for developers, listed in the official shadcn/ui directory | [ui.cortexcn.dev](https://ui.cortexcn.dev) |
 | **Invar** | Upgrades your code to a new AI SDK version and opens a pull request only when it can prove nothing broke | Pre-launch |
 | **SuperKalam 180** | Reads a handwritten 3-hour UPSC paper and shows where the student starts losing marks | [Live demo](https://superkalam180.syedmoinuddin.com) |
