@@ -55,7 +55,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 | Project | Pull request | What it does | Approved |
 |---|---|---|---|
 | Optics · MOZARK | [#1587](https://github.com/mozarkai/optics-framework/pull/1587) | Wait For Response can wait for one event on a server-sent event stream | Dec 8, 2026 · 12:32 PM |
-| Optics · MOZARK | [#1817](https://github.com/mozarkai/optics-framework/pull/1817) | Dry runs refuse every Run Loop the real run refuses, with the same error | Dec 8, 2026 · 6:10 PM |
+| Optics · MOZARK | [#1817](https://github.com/mozarkai/optics-framework/pull/1817) | Dry runs refuse every Run Loop the real run refuses, with the same error | Dec 8, 2026 · 5:53 PM |
 
 **🟡 In review**
 
