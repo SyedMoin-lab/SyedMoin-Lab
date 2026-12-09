@@ -63,9 +63,9 @@ I build products end to end: the screens people use, the APIs and data behind th
 | Optics · MOZARK | [#1951](https://github.com/mozarkai/optics-framework/pull/1951) | `optics serve --workers` writes each log line once instead of three times (a bug I found) | Dec 8, 2026 · 11:51 PM |
 | Optics · MOZARK | [#1952](https://github.com/mozarkai/optics-framework/pull/1952) | A clean drain no longer ends with a false uvicorn error (a bug I found) | Dec 8, 2026 · 11:51 PM |
 | Optics · MOZARK | [#1815](https://github.com/mozarkai/optics-framework/pull/1815) | A prompt answer typed through MCP, `optics live` or the builder is recorded as a secret | Dec 8, 2026 · 11:03 PM |
-| Optics · MOZARK | [#2051](https://github.com/mozarkai/optics-framework/pull/2051) | Dry runs catch a misspelled name inside an Evaluate, Read Data or Condition, with the run's own error (a bug I found) | Dec 9, 2026 · 9:01 AM |
-| Optics · MOZARK | [#2052](https://github.com/mozarkai/optics-framework/pull/2052) | Dry runs catch an undefined name in an API's endpoint, headers or body (a bug I found) | Dec 9, 2026 · 9:01 AM |
-| Optics · MOZARK | [#2053](https://github.com/mozarkai/optics-framework/pull/2053) | Dry runs fail a Condition every run fails and warn about targets only a branch reaches (a bug I found) | Dec 9, 2026 · 9:01 AM |
+| Optics · MOZARK | [#2051](https://github.com/mozarkai/optics-framework/pull/2051) | Dry runs catch a misspelled name inside an Evaluate, Read Data or Condition, with the run's own error (a bug I found) | Dec 9, 2026 · 9:00 AM |
+| Optics · MOZARK | [#2052](https://github.com/mozarkai/optics-framework/pull/2052) | Dry runs catch an undefined name in an API's endpoint, headers or body (a bug I found) | Dec 9, 2026 · 9:00 AM |
+| Optics · MOZARK | [#2053](https://github.com/mozarkai/optics-framework/pull/2053) | Dry runs fail a Condition every run fails and warn about targets only a branch reaches (a bug I found) | Dec 9, 2026 · 8:53 AM |
 
 **🟡 In review**
 
