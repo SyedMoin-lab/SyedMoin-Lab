@@ -45,13 +45,14 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 | Project | Pull request | What it does | Merged |
 |---|---|---|---|
+| [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4180](https://github.com/abhigyanpatwari/GitNexus/pull/4180) | Semantic search now warns when it skips the exact scan, instead of returning partial results silently | Dec 9, 2026 · 3:30 AM |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4179](https://github.com/abhigyanpatwari/GitNexus/pull/4179) | Large graph downloads no longer fail at a fixed 120 s; they time out only when the stream goes idle. Closed [#705](https://github.com/abhigyanpatwari/GitNexus/issues/705) and [#4497](https://github.com/abhigyanpatwari/GitNexus/issues/4497) | Dec 8, 2026 · 11:23 PM |
 | [Optics](https://github.com/mozarkai/optics-framework) · MOZARK | [#1613](https://github.com/mozarkai/optics-framework/pull/1613) | A secret's `@:` prefix no longer leaks into browser prompts or test reports (fixes my own bug report [#1611](https://github.com/mozarkai/optics-framework/issues/1611)) | Dec 7, 2026 · 4:58 AM |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473) | `analyze` no longer hangs on large Java repos. The reporter confirmed it on 5 production codebases: **34+ hours down to about 5 minutes** | Dec 5, 2026 · 9:20 PM |
 | [Optics](https://github.com/mozarkai/optics-framework) · MOZARK | [#883](https://github.com/mozarkai/optics-framework/pull/883) | Wait For Response: tests can check the API response behind a click, not just the screen | Dec 5, 2026 · 8:08 AM |
 | [GitNexus](https://github.com/abhigyanpatwari/GitNexus) · Akon Labs (YC S26) | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440) | Made a flaky CI test deterministic | Dec 4, 2026 · 8:21 PM |
 
-**👍 Approved, heading to the merge queue** (times in IST)
+**👍 Approved in peer review, waiting for a maintainer to merge** (times in IST)
 
 | Project | Pull request | What it does | Approved |
 |---|---|---|---|
@@ -62,13 +63,16 @@ I build products end to end: the screens people use, the APIs and data behind th
 | Optics · MOZARK | [#1951](https://github.com/mozarkai/optics-framework/pull/1951) | `optics serve --workers` writes each log line once instead of three times (a bug I found) | Dec 8, 2026 · 11:51 PM |
 | Optics · MOZARK | [#1952](https://github.com/mozarkai/optics-framework/pull/1952) | A clean drain no longer ends with a false uvicorn error (a bug I found) | Dec 8, 2026 · 11:51 PM |
 | Optics · MOZARK | [#1815](https://github.com/mozarkai/optics-framework/pull/1815) | A prompt answer typed through MCP, `optics live` or the builder is recorded as a secret | Dec 8, 2026 · 11:03 PM |
+| Optics · MOZARK | [#2051](https://github.com/mozarkai/optics-framework/pull/2051) | Dry runs catch a misspelled name inside an Evaluate, Read Data or Condition, with the run's own error (a bug I found) | Dec 9, 2026 · 9:01 AM |
+| Optics · MOZARK | [#2052](https://github.com/mozarkai/optics-framework/pull/2052) | Dry runs catch an undefined name in an API's endpoint, headers or body (a bug I found) | Dec 9, 2026 · 9:01 AM |
+| Optics · MOZARK | [#2053](https://github.com/mozarkai/optics-framework/pull/2053) | Dry runs fail a Condition every run fails and warn about targets only a branch reaches (a bug I found) | Dec 9, 2026 · 9:01 AM |
 
 **🟡 In review**
 
 | Project | Pull requests |
 |---|---|
-| Optics · MOZARK | **Features:** Selenium network capture over BiDi [#1709](https://github.com/mozarkai/optics-framework/pull/1709), HTTP MCP health checks and graceful drain [#1608](https://github.com/mozarkai/optics-framework/pull/1608), multi-worker `optics serve` [#1947](https://github.com/mozarkai/optics-framework/pull/1947), decision models core [#2047](https://github.com/mozarkai/optics-framework/pull/2047) · **Fixes:** Go Back across sites [#1615](https://github.com/mozarkai/optics-framework/pull/1615), Windows workers stalling [#2024](https://github.com/mozarkai/optics-framework/pull/2024), Python 3.13 TLS test [#1942](https://github.com/mozarkai/optics-framework/pull/1942), Appium visibility [#1923](https://github.com/mozarkai/optics-framework/pull/1923) [#1812](https://github.com/mozarkai/optics-framework/pull/1812), Docker health checks [#1944](https://github.com/mozarkai/optics-framework/pull/1944) · **Dry run catches what the run fails:** [#2049](https://github.com/mozarkai/optics-framework/pull/2049) [#2050](https://github.com/mozarkai/optics-framework/pull/2050) [#2051](https://github.com/mozarkai/optics-framework/pull/2051) [#2052](https://github.com/mozarkai/optics-framework/pull/2052) [#2053](https://github.com/mozarkai/optics-framework/pull/2053) · [all ready PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+is%3Aopen+author%3ASyedMoin-lab+draft%3Afalse) |
-| GitNexus · Akon Labs (YC S26) | [#4180](https://github.com/abhigyanpatwari/GitNexus/pull/4180) search warning · [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) Move build progress |
+| Optics · MOZARK | **Features:** Selenium network capture over BiDi [#1709](https://github.com/mozarkai/optics-framework/pull/1709), HTTP MCP health checks and graceful drain [#1608](https://github.com/mozarkai/optics-framework/pull/1608), multi-worker `optics serve` [#1947](https://github.com/mozarkai/optics-framework/pull/1947), decision models core [#2047](https://github.com/mozarkai/optics-framework/pull/2047) · **Fixes:** Go Back across sites [#1615](https://github.com/mozarkai/optics-framework/pull/1615), Windows workers stalling [#2024](https://github.com/mozarkai/optics-framework/pull/2024), Python 3.13 TLS test [#1942](https://github.com/mozarkai/optics-framework/pull/1942), Appium visibility [#1923](https://github.com/mozarkai/optics-framework/pull/1923) [#1812](https://github.com/mozarkai/optics-framework/pull/1812), Docker health checks [#1944](https://github.com/mozarkai/optics-framework/pull/1944) · **Dry run catches what the run fails:** [#2049](https://github.com/mozarkai/optics-framework/pull/2049) [#2050](https://github.com/mozarkai/optics-framework/pull/2050)  · [all ready PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+is%3Aopen+author%3ASyedMoin-lab+draft%3Afalse) |
+| GitNexus · Akon Labs (YC S26) | [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) Move build progress |
 
 **🛠️ In progress**
 
