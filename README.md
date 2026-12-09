@@ -53,7 +53,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ### MOZARK · Optics Framework
 
-🏆 **#14 of 48** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (last board update: Dec 6, 2026) · 📌 **Assigned to me by the maintainer:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) · 🐞 **Filed 16 issues** and opened fixes for most of them
+🏆 **#14 of 48** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (board updated Dec 7, 2026) · 📌 **Assigned to me by the maintainer:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) · 🐞 **Filed 16 issues**, 14 of them with my own fix
 
 **✅ Merged** (times in IST)
 
@@ -70,9 +70,9 @@ I build products end to end: the screens people use, the APIs and data behind th
 | [#1817](https://github.com/mozarkai/optics-framework/pull/1817) | Dry runs refuse every Run Loop the real run refuses, with the same error | Dec 8, 2026 · 5:53 PM |
 | [#1809](https://github.com/mozarkai/optics-framework/pull/1809) | Dry runs accept a name that a Condition branch sets, as the real run does | Dec 8, 2026 · 11:02 PM |
 | [#1922](https://github.com/mozarkai/optics-framework/pull/1922) | Lease Selenium sessions from a provider's WebDriver hub, like Appium devices | Dec 8, 2026 · 11:51 PM |
-| [#1951](https://github.com/mozarkai/optics-framework/pull/1951) | `optics serve --workers` writes each log line once instead of three times (a bug I found) | Dec 8, 2026 · 11:51 PM |
+| [#1951](https://github.com/mozarkai/optics-framework/pull/1951) | `optics serve --workers` writes each log line once instead of three times (a bug I found) | Dec 8, 2026 · 11:50 PM |
 | [#1952](https://github.com/mozarkai/optics-framework/pull/1952) | A clean drain no longer ends with a false uvicorn error (a bug I found) | Dec 8, 2026 · 11:51 PM |
-| [#1815](https://github.com/mozarkai/optics-framework/pull/1815) | A prompt answer typed through MCP, `optics live` or the builder is recorded as a secret | Dec 8, 2026 · 11:03 PM |
+| [#1815](https://github.com/mozarkai/optics-framework/pull/1815) | A prompt answer typed through MCP, `optics live` or the builder is recorded as a secret | Dec 8, 2026 · 11:02 PM |
 | [#2051](https://github.com/mozarkai/optics-framework/pull/2051) | Dry runs catch a misspelled name inside an Evaluate, Read Data or Condition, with the run's own error (a bug I found) | Dec 9, 2026 · 9:00 AM |
 | [#2052](https://github.com/mozarkai/optics-framework/pull/2052) | Dry runs catch an undefined name in an API's endpoint, headers or body (a bug I found) | Dec 9, 2026 · 9:00 AM |
 | [#2053](https://github.com/mozarkai/optics-framework/pull/2053) | Dry runs fail a Condition every run fails and warn about targets only a branch reaches (a bug I found) | Dec 9, 2026 · 8:53 AM |
