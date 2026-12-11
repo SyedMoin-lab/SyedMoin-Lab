@@ -39,17 +39,27 @@ I build products end to end: the screens people use, the APIs and data behind th
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
 </p>
 
-**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 33 pull requests across 4 companies so far.
+**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 40 pull requests across 7 companies so far.
 
 | Company | ✅ Merged | 👍 Approved in peer review | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 2 | 10 | 12 | 1 |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 2 | 10 | 13 | 1 |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | | 1 | |
-| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | | | 2 | |
-| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | | | | 1 |
-| **Total** | **6** | **10** | **15** | **2** |
+| [PostHog](https://github.com/PostHog/posthog) (YC W20) | | | 1 | |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | | | 2 | |
+| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | | | 3 | |
+| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | | | 1 | 1 |
+| [Payload](https://github.com/payloadcms/payload) (YC S22) | | | | 1 |
+| **Total** | **6** | **10** | **21** | **3** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
+
+**What sets my work apart**
+- 🧪 **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
+- 🔍 **I find bugs nobody reported.** 16 issues filed at Optics, 14 of them with my own fix.
+- 🛠️ **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
+- 🤝 **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
+- 👀 **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
 
 ### MOZARK · Optics Framework
 
@@ -77,7 +87,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 | [#2052](https://github.com/mozarkai/optics-framework/pull/2052) | Dry runs catch an undefined name in an API's endpoint, headers or body (a bug I found) | Dec 9, 2026 · 9:00 AM |
 | [#2053](https://github.com/mozarkai/optics-framework/pull/2053) | Dry runs fail a Condition every run fails and warn about targets only a branch reaches (a bug I found) | Dec 9, 2026 · 8:53 AM |
 
-**🟡 In review:** **Features:** Selenium network capture over BiDi [#1709](https://github.com/mozarkai/optics-framework/pull/1709), HTTP MCP health checks and graceful drain [#1608](https://github.com/mozarkai/optics-framework/pull/1608), multi-worker `optics serve` [#1947](https://github.com/mozarkai/optics-framework/pull/1947), decision models core [#2047](https://github.com/mozarkai/optics-framework/pull/2047) · **Fixes:** Go Back across sites [#1615](https://github.com/mozarkai/optics-framework/pull/1615), Windows workers stalling [#2024](https://github.com/mozarkai/optics-framework/pull/2024), Python 3.13 TLS test [#1942](https://github.com/mozarkai/optics-framework/pull/1942), Appium visibility [#1923](https://github.com/mozarkai/optics-framework/pull/1923) [#1812](https://github.com/mozarkai/optics-framework/pull/1812), Docker health checks [#1944](https://github.com/mozarkai/optics-framework/pull/1944) · **Dry run catches what the run fails:** [#2049](https://github.com/mozarkai/optics-framework/pull/2049) [#2050](https://github.com/mozarkai/optics-framework/pull/2050)  · [all ready PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+is%3Aopen+author%3ASyedMoin-lab+draft%3Afalse)
+**🟡 In review:** **Newest:** dry-run warns when a request timeout always beats an API's `max_ms` [#2132](https://github.com/mozarkai/optics-framework/pull/2132) (opened Dec 11, 2026 · 12:38 PM) · **Features:** Selenium network capture over BiDi [#1709](https://github.com/mozarkai/optics-framework/pull/1709), HTTP MCP health checks and graceful drain [#1608](https://github.com/mozarkai/optics-framework/pull/1608), multi-worker `optics serve` [#1947](https://github.com/mozarkai/optics-framework/pull/1947), decision models core [#2047](https://github.com/mozarkai/optics-framework/pull/2047) · **Fixes:** Go Back across sites [#1615](https://github.com/mozarkai/optics-framework/pull/1615), Windows workers stalling [#2024](https://github.com/mozarkai/optics-framework/pull/2024), Python 3.13 TLS test [#1942](https://github.com/mozarkai/optics-framework/pull/1942), Appium visibility [#1923](https://github.com/mozarkai/optics-framework/pull/1923) [#1812](https://github.com/mozarkai/optics-framework/pull/1812), Docker health checks [#1944](https://github.com/mozarkai/optics-framework/pull/1944) · **Dry run catches what the run fails:** [#2049](https://github.com/mozarkai/optics-framework/pull/2049) [#2050](https://github.com/mozarkai/optics-framework/pull/2050)  · [all ready PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+is%3Aopen+author%3ASyedMoin-lab+draft%3Afalse)
 
 **🛠️ In progress:** draft [#1920](https://github.com/mozarkai/optics-framework/pull/1920) (stream reads under the keyword lock) · Decision models: a second contributor is building on my core interface [#1795](https://github.com/mozarkai/optics-framework/issues/1795) · device switching across platforms in `optics live` [#299](https://github.com/mozarkai/optics-framework/issues/299) · **9 bugs I found and filed**, each with a fix: [#1941](https://github.com/mozarkai/optics-framework/issues/1941), [#1949](https://github.com/mozarkai/optics-framework/issues/1949), [#1950](https://github.com/mozarkai/optics-framework/issues/1950), [#2013](https://github.com/mozarkai/optics-framework/issues/2013), and 5 cases where a dry run passes but the real run fails ([#2043](https://github.com/mozarkai/optics-framework/issues/2043), [#2044](https://github.com/mozarkai/optics-framework/issues/2044), [#2045](https://github.com/mozarkai/optics-framework/issues/2045), [#2046](https://github.com/mozarkai/optics-framework/issues/2046), [#2048](https://github.com/mozarkai/optics-framework/issues/2048))
 
@@ -96,11 +106,25 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ### SigNoz (YC W21)
 
-**🟡 In review:** [#13873](https://github.com/SigNoz/signoz/pull/13873) alert links that filter on the keys behind aliased labels · [#503](https://github.com/SigNoz/signoz-mcp-server/pull/503) the MCP server runs without an API key against a SigNoz that impersonates
+**🟡 In review:** [#13873](https://github.com/SigNoz/signoz/pull/13873) alert links that filter on the keys behind aliased labels · [#13889](https://github.com/SigNoz/signoz/pull/13889) shows the number of matching logs next to the chart toggle · [#503](https://github.com/SigNoz/signoz-mcp-server/pull/503) the MCP server runs without an API key against a SigNoz that impersonates
 
 ### OpenWork (YC S26)
 
+**🟡 In review:** [#8222](https://github.com/different-ai/openwork/pull/8222) new sessions start on the calling session's model
+
 **🛠️ In progress:** [#8132](https://github.com/different-ai/openwork/pull/8132) sign in to remote MCP apps through the v2 chat engine
+
+### PostHog (YC W20)
+
+**🟡 In review:** [#150398](https://github.com/PostHog/posthog/pull/150398) broadcast test emails honor the "track opens/clicks" settings (opened Dec 11, 2026 · 12:39 PM)
+
+### Oh My OpenAgent by Sisyphus Labs (YC W27)
+
+**🟡 In review:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, approved by the project's review bot (Dec 11, 2026 · 12:29 AM) · [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh, with live Senpi QA
+
+### Payload (YC S22)
+
+**🛠️ In progress:** [#20431](https://github.com/payloadcms/payload/pull/20431) the mobile nav close button gets an accessible name and a visible focus ring (opened Dec 11, 2026 · 11:23 AM)
 
 ## 🚀 Products I'm building
 
