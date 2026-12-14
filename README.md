@@ -43,14 +43,14 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 | Company | ✅ Merged | 👍 Approved in peer review | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 2 | 10 | 13 | 1 |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 3 | 9 | 13 | 1 |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | | 1 | |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | | | 1 | |
-| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | | | 2 | |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | | 1 | |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | | | 3 | |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | | | 1 | 1 |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | | | | 1 |
-| **Total** | **6** | **10** | **21** | **3** |
+| **Total** | **8** | **9** | **20** | **3** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -58,7 +58,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 - 🧪 **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
 - 🔍 **I find bugs nobody reported.** 16 issues filed at Optics, 14 of them with my own fix.
 - 🛠️ **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
-- 🤝 **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
+- 🤝 **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
 - 👀 **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
 
 ### MOZARK · Optics Framework
@@ -69,6 +69,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 | Pull request | What it does | Merged |
 |---|---|---|
+| [#1587](https://github.com/mozarkai/optics-framework/pull/1587) | Server-sent events reach Wait For Response: each streamed event can be matched and checked like a normal response (closes [#1460](https://github.com/mozarkai/optics-framework/issues/1460), assigned to me by the maintainer) | Dec 14, 2026 · 4:37 PM |
 | [#1613](https://github.com/mozarkai/optics-framework/pull/1613) | A secret's `@:` prefix no longer leaks into browser prompts or test reports (fixes my own bug report [#1611](https://github.com/mozarkai/optics-framework/issues/1611)) | Dec 7, 2026 · 4:58 AM |
 | [#883](https://github.com/mozarkai/optics-framework/pull/883) | Wait For Response: tests can check the API response behind a click, not just the screen | Dec 5, 2026 · 8:08 AM |
 
@@ -76,7 +77,6 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 | Pull request | What it does | Approved |
 |---|---|---|
-| [#1587](https://github.com/mozarkai/optics-framework/pull/1587) | Wait For Response can wait for one event on a server-sent event stream | Dec 8, 2026 · 12:32 PM |
 | [#1817](https://github.com/mozarkai/optics-framework/pull/1817) | Dry runs refuse every Run Loop the real run refuses, with the same error | Dec 8, 2026 · 5:53 PM |
 | [#1809](https://github.com/mozarkai/optics-framework/pull/1809) | Dry runs accept a name that a Condition branch sets, as the real run does | Dec 8, 2026 · 11:02 PM |
 | [#1922](https://github.com/mozarkai/optics-framework/pull/1922) | Lease Selenium sessions from a provider's WebDriver hub, like Appium devices | Dec 8, 2026 · 11:51 PM |
@@ -120,7 +120,9 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ### Oh My OpenAgent by Sisyphus Labs (YC W27)
 
-**🟡 In review:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, approved by the project's review bot (Dec 11, 2026 · 12:29 AM) · [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh, with live Senpi QA
+**✅ Merged:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, merged by the maintainer (Dec 13, 2026 · 2:38 PM)
+
+**🟡 In review:** [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh, with live Senpi QA
 
 ### Payload (YC S22)
 
