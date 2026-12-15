@@ -43,14 +43,14 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 | Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | 3 | |
-| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | |
-| [PostHog](https://github.com/PostHog/posthog) (YC W20) | | 1 | |
-| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | 1 | |
-| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | | 3 | |
-| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | | 1 | 1 |
-| [Payload](https://github.com/payloadcms/payload) (YC S22) | | | 1 |
-| [Pangolin](https://github.com/fosrl) (YC S25) | | 2 | |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | 3 | 0 |
+| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | 0 |
+| [PostHog](https://github.com/PostHog/posthog) (YC W20) | 0 | 1 | 0 |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | 1 | 0 |
+| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | 0 | 3 | 0 |
+| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | 0 | 1 | 1 |
+| [Payload](https://github.com/payloadcms/payload) (YC S22) | 0 | 0 | 1 |
+| [Pangolin](https://github.com/fosrl) (YC S25) | 0 | 2 | 0 |
 | **Total** | **29** | **12** | **2** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
