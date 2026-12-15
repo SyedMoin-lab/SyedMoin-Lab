@@ -127,7 +127,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ### Pangolin (YC S25)
 
-**🟡 In review:** [newt #511](https://github.com/fosrl/newt/pull/511) a malformed server key no longer crashes the Newt agent; it's checked once when the registration arrives (closes [#507](https://github.com/fosrl/newt/issues/507)) · [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response" (closes [#194](https://github.com/fosrl/cli/issues/194))
+**🟡 In review:** [newt #511](https://github.com/fosrl/newt/pull/511) a malformed server key no longer crashes the Newt agent or drops a working tunnel: the key is checked once, before anything is torn down, a design reworked with the issue's reporter in review (closes [#507](https://github.com/fosrl/newt/issues/507)) · [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response" (closes [#194](https://github.com/fosrl/cli/issues/194))
 
 ### PostHog (YC W20)
 
