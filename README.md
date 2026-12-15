@@ -39,23 +39,24 @@ I build products end to end: the screens people use, the APIs and data behind th
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
 </p>
 
-**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 40 pull requests across 7 companies so far.
+**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 40 pull requests across 7 companies so far: **29 merged**.
 
-| Company | ✅ Merged | 👍 Approved in peer review | 🟡 In review | 🛠️ In progress |
-|---|:-:|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 3 | 9 | 13 | 1 |
-| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | | 1 | |
-| [PostHog](https://github.com/PostHog/posthog) (YC W20) | | | 1 | |
-| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | | 1 | |
-| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | | | 3 | |
-| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | | | 1 | 1 |
-| [Payload](https://github.com/payloadcms/payload) (YC S22) | | | | 1 |
-| **Total** | **8** | **9** | **20** | **3** |
+| Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
+|---|:-:|:-:|:-:|
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | | |
+| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | |
+| [PostHog](https://github.com/PostHog/posthog) (YC W20) | | 1 | |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | 1 | |
+| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | | 3 | |
+| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | | 1 | 1 |
+| [Payload](https://github.com/payloadcms/payload) (YC S22) | | | 1 |
+| **Total** | **29** | **7** | **2** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 **What sets my work apart**
 - 🧪 **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
+- 🚀 **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my 26 Optics PRs are merged and a 25th was folded into a merged one.
 - 🔍 **I find bugs nobody reported.** 16 issues filed at Optics, 14 of them with my own fix.
 - 🛠️ **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
 - 🤝 **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
@@ -65,31 +66,38 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 🏆 **#7 of 60** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (up from #14; board updated Dec 14, 2026) · 📌 **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · 🐞 **Filed 16 issues**, 14 of them with my own fix
 
-**✅ Merged** (times in IST)
+**✅ Merged: 24 pull requests** (times in IST)
 
 | Pull request | What it does | Merged |
 |---|---|---|
+| [#1709](https://github.com/mozarkai/optics-framework/pull/1709) | Selenium tests can wait for network responses over WebDriver BiDi, as Playwright tests do | Dec 15, 2026 · 4:56 AM |
+| [#2047](https://github.com/mozarkai/optics-framework/pull/2047) | Decision models core, first used to clean up recordings | Dec 15, 2026 · 4:55 AM |
+| [#2132](https://github.com/mozarkai/optics-framework/pull/2132) | Dry runs warn when an API's `max_ms` is not below its request timeout | Dec 15, 2026 · 4:54 AM |
+| [#1815](https://github.com/mozarkai/optics-framework/pull/1815) | A prompt answer typed through MCP, `optics live` or the builder is recorded as a secret | Dec 15, 2026 · 4:51 AM |
+| [#1922](https://github.com/mozarkai/optics-framework/pull/1922) | Lease Selenium sessions from a provider's WebDriver hub, like Appium devices | Dec 15, 2026 · 4:48 AM |
+| [#2053](https://github.com/mozarkai/optics-framework/pull/2053) | Dry runs fail a Condition every run fails and warn about targets only a branch reaches (a bug I found) | Dec 15, 2026 · 4:46 AM |
+| [#1615](https://github.com/mozarkai/optics-framework/pull/1615) | Go Back from another site works in a Playwright tab and the Chrome driver instead of closing the tab | Dec 15, 2026 · 4:43 AM |
+| [#2050](https://github.com/mozarkai/optics-framework/pull/2050) | Dry runs accept a name a skipped step may define inside an element value | Dec 15, 2026 · 4:41 AM |
+| [#1920](https://github.com/mozarkai/optics-framework/pull/1920) | A workspace stream's snapshot waits for a running keyword | Dec 15, 2026 · 4:40 AM |
+| [#1817](https://github.com/mozarkai/optics-framework/pull/1817) | Dry runs refuse every Run Loop the real run refuses, with the same error | Dec 15, 2026 · 4:38 AM |
+| [#2052](https://github.com/mozarkai/optics-framework/pull/2052) | Dry runs catch an undefined name in an API's endpoint, headers or body (a bug I found) | Dec 15, 2026 · 4:36 AM |
+| [#1947](https://github.com/mozarkai/optics-framework/pull/1947) | `optics serve --workers` drains every worker and adds up their metrics | Dec 15, 2026 · 4:33 AM |
+| [#1812](https://github.com/mozarkai/optics-framework/pull/1812) | Every DOM visibility check clips an element only by the ancestors that contain it, across web, phone and TV | Dec 15, 2026 · 4:32 AM |
+| [#2051](https://github.com/mozarkai/optics-framework/pull/2051) | Dry runs catch a misspelled name inside an Evaluate, Read Data or Condition (a bug I found) | Dec 15, 2026 · 4:29 AM |
+| [#2049](https://github.com/mozarkai/optics-framework/pull/2049) | Dry runs refuse `store_as` on a keyword that returns nothing | Dec 15, 2026 · 4:25 AM |
+| [#1944](https://github.com/mozarkai/optics-framework/pull/1944) | Docker health checks on the API containers' `/readyz`, with the probes documented | Dec 15, 2026 · 4:24 AM |
+| [#1608](https://github.com/mozarkai/optics-framework/pull/1608) | HTTP MCP gets health probes, graceful drain and metrics | Dec 15, 2026 · 4:22 AM |
+| [#1809](https://github.com/mozarkai/optics-framework/pull/1809) | Dry runs accept a name that a Condition branch sets, as the real run does | Dec 15, 2026 · 4:22 AM |
+| [#1952](https://github.com/mozarkai/optics-framework/pull/1952) | A clean drain no longer ends with a false uvicorn error (a bug I found) | Dec 15, 2026 · 4:20 AM |
+| [#1942](https://github.com/mozarkai/optics-framework/pull/1942) | The TLS test's certificates pass Python 3.13's stricter checks (a bug I found) | Dec 15, 2026 · 4:15 AM |
+| [#1951](https://github.com/mozarkai/optics-framework/pull/1951) | `optics serve --workers` writes each log line once instead of three times (a bug I found) | Dec 15, 2026 · 4:15 AM |
 | [#1587](https://github.com/mozarkai/optics-framework/pull/1587) | Server-sent events reach Wait For Response: each streamed event can be matched and checked like a normal response (closes [#1460](https://github.com/mozarkai/optics-framework/issues/1460), assigned to me by the maintainer) | Dec 14, 2026 · 4:37 PM |
 | [#1613](https://github.com/mozarkai/optics-framework/pull/1613) | A secret's `@:` prefix no longer leaks into browser prompts or test reports (fixes my own bug report [#1611](https://github.com/mozarkai/optics-framework/issues/1611)) | Dec 7, 2026 · 4:58 AM |
 | [#883](https://github.com/mozarkai/optics-framework/pull/883) | Wait For Response: tests can check the API response behind a click, not just the screen | Dec 5, 2026 · 8:08 AM |
 
-**👍 Approved in peer review, waiting for a maintainer to merge** (times in IST)
+**Closed:** [#1923](https://github.com/mozarkai/optics-framework/pull/1923) was folded into the merged [#1812](https://github.com/mozarkai/optics-framework/pull/1812); [#2024](https://github.com/mozarkai/optics-framework/pull/2024) was closed with a maintainer write-up that turned it into [#2216](https://github.com/mozarkai/optics-framework/issues/2216), with my test as the acceptance test.
 
-| Pull request | What it does | Approved |
-|---|---|---|
-| [#1817](https://github.com/mozarkai/optics-framework/pull/1817) | Dry runs refuse every Run Loop the real run refuses, with the same error | Dec 8, 2026 · 5:53 PM |
-| [#1809](https://github.com/mozarkai/optics-framework/pull/1809) | Dry runs accept a name that a Condition branch sets, as the real run does | Dec 8, 2026 · 11:02 PM |
-| [#1922](https://github.com/mozarkai/optics-framework/pull/1922) | Lease Selenium sessions from a provider's WebDriver hub, like Appium devices | Dec 8, 2026 · 11:51 PM |
-| [#1951](https://github.com/mozarkai/optics-framework/pull/1951) | `optics serve --workers` writes each log line once instead of three times (a bug I found) | Dec 8, 2026 · 11:50 PM |
-| [#1952](https://github.com/mozarkai/optics-framework/pull/1952) | A clean drain no longer ends with a false uvicorn error (a bug I found) | Dec 8, 2026 · 11:51 PM |
-| [#1815](https://github.com/mozarkai/optics-framework/pull/1815) | A prompt answer typed through MCP, `optics live` or the builder is recorded as a secret | Dec 8, 2026 · 11:02 PM |
-| [#2051](https://github.com/mozarkai/optics-framework/pull/2051) | Dry runs catch a misspelled name inside an Evaluate, Read Data or Condition, with the run's own error (a bug I found) | Dec 9, 2026 · 9:00 AM |
-| [#2052](https://github.com/mozarkai/optics-framework/pull/2052) | Dry runs catch an undefined name in an API's endpoint, headers or body (a bug I found) | Dec 9, 2026 · 9:00 AM |
-| [#2053](https://github.com/mozarkai/optics-framework/pull/2053) | Dry runs fail a Condition every run fails and warn about targets only a branch reaches (a bug I found) | Dec 9, 2026 · 8:53 AM |
-
-**🟡 In review:** **Newest:** dry-run warns when an API's `max_ms` is not below its request timeout [#2132](https://github.com/mozarkai/optics-framework/pull/2132) (opened Dec 11, 2026 · 12:37 PM) · **Features:** Selenium network capture over BiDi [#1709](https://github.com/mozarkai/optics-framework/pull/1709), HTTP MCP health checks and graceful drain [#1608](https://github.com/mozarkai/optics-framework/pull/1608), multi-worker `optics serve` [#1947](https://github.com/mozarkai/optics-framework/pull/1947), decision models core [#2047](https://github.com/mozarkai/optics-framework/pull/2047) · **Fixes:** Go Back across sites [#1615](https://github.com/mozarkai/optics-framework/pull/1615), Windows workers stalling [#2024](https://github.com/mozarkai/optics-framework/pull/2024), Python 3.13 TLS test [#1942](https://github.com/mozarkai/optics-framework/pull/1942), Appium visibility [#1923](https://github.com/mozarkai/optics-framework/pull/1923) [#1812](https://github.com/mozarkai/optics-framework/pull/1812), Docker health checks [#1944](https://github.com/mozarkai/optics-framework/pull/1944) · **Dry run catches what the run fails:** [#2049](https://github.com/mozarkai/optics-framework/pull/2049) [#2050](https://github.com/mozarkai/optics-framework/pull/2050)  · [all ready PRs](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+is%3Aopen+author%3ASyedMoin-lab+draft%3Afalse)
-
-**🛠️ In progress:** draft [#1920](https://github.com/mozarkai/optics-framework/pull/1920) (stream reads under the keyword lock) · Decision models: a second contributor is building on my core interface [#1795](https://github.com/mozarkai/optics-framework/issues/1795) · device switching across platforms in `optics live` [#299](https://github.com/mozarkai/optics-framework/issues/299) · **9 bugs I found and filed**, each with a fix: [#1941](https://github.com/mozarkai/optics-framework/issues/1941), [#1949](https://github.com/mozarkai/optics-framework/issues/1949), [#1950](https://github.com/mozarkai/optics-framework/issues/1950), [#2013](https://github.com/mozarkai/optics-framework/issues/2013), and 5 cases where a dry run passes but the real run fails ([#2043](https://github.com/mozarkai/optics-framework/issues/2043), [#2044](https://github.com/mozarkai/optics-framework/issues/2044), [#2045](https://github.com/mozarkai/optics-framework/issues/2045), [#2046](https://github.com/mozarkai/optics-framework/issues/2046), [#2048](https://github.com/mozarkai/optics-framework/issues/2048))
+**🛠️ Next:** follow-ups the maintainer opened on my merged work: [#2194](https://github.com/mozarkai/optics-framework/issues/2194), [#2190](https://github.com/mozarkai/optics-framework/issues/2190), [#2178](https://github.com/mozarkai/optics-framework/issues/2178)
 
 ### Akon Labs · GitNexus (YC S26)
 
