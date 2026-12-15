@@ -39,24 +39,25 @@ I build products end to end: the screens people use, the APIs and data behind th
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
 </p>
 
-**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 40 pull requests across 7 companies so far: **29 merged**.
+**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 45 pull requests across 8 companies so far: **29 merged**.
 
 | Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | | |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | 3 | |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | | 1 | |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | 1 | |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | | 3 | |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | | 1 | 1 |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | | | 1 |
-| **Total** | **29** | **7** | **2** |
+| [Pangolin](https://github.com/fosrl) (YC S25) | | 2 | |
+| **Total** | **29** | **12** | **2** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 **What sets my work apart**
 - 🧪 **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
-- 🚀 **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my 26 Optics PRs are merged and a 25th was folded into a merged one.
+- 🚀 **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
 - 🔍 **I find bugs nobody reported.** 16 issues filed at Optics, 14 of them with my own fix.
 - 🛠️ **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
 - 🤝 **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
@@ -97,7 +98,9 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 **Closed:** [#1923](https://github.com/mozarkai/optics-framework/pull/1923) was folded into the merged [#1812](https://github.com/mozarkai/optics-framework/pull/1812); [#2024](https://github.com/mozarkai/optics-framework/pull/2024) was closed with a maintainer write-up that turned it into [#2216](https://github.com/mozarkai/optics-framework/issues/2216), with my test as the acceptance test.
 
-**🛠️ Next:** follow-ups the maintainer opened on my merged work: [#2194](https://github.com/mozarkai/optics-framework/issues/2194), [#2190](https://github.com/mozarkai/optics-framework/issues/2190), [#2178](https://github.com/mozarkai/optics-framework/issues/2178)
+**🟡 In review** (opened Dec 15, 2026): server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229)
+
+**🛠️ Next:** [#2190](https://github.com/mozarkai/optics-framework/issues/2190), another follow-up the maintainer opened on my merged work
 
 ### Akon Labs · GitNexus (YC S26)
 
@@ -121,6 +124,10 @@ I build products end to end: the screens people use, the APIs and data behind th
 **🟡 In review:** [#8222](https://github.com/different-ai/openwork/pull/8222) new sessions start on the calling session's model
 
 **🛠️ In progress:** [#8132](https://github.com/different-ai/openwork/pull/8132) sign in to remote MCP apps through the v2 chat engine
+
+### Pangolin (YC S25)
+
+**🟡 In review:** [newt #511](https://github.com/fosrl/newt/pull/511) a malformed server key no longer crashes the Newt agent; it's checked once when the registration arrives (closes [#507](https://github.com/fosrl/newt/issues/507)) · [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response" (closes [#194](https://github.com/fosrl/cli/issues/194))
 
 ### PostHog (YC W20)
 
