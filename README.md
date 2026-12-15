@@ -39,19 +39,19 @@ I build products end to end: the screens people use, the APIs and data behind th
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
 </p>
 
-**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 45 pull requests across 8 companies so far: **29 merged**.
+**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 47 pull requests across 8 companies so far: **29 merged**.
 
 | Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | 3 | – |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | 5 | – |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | 1 | – |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 3 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 1 | 1 |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 1 |
-| [Pangolin](https://github.com/fosrl) (YC S25) | – | 2 | – |
-| **Total** | **29** | **12** | **2** |
+| [Pangolin](https://github.com/fosrl) (YC S25) | – | 1 | – |
+| **Total** | **29** | **13** | **2** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -98,7 +98,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 **Closed:** [#1923](https://github.com/mozarkai/optics-framework/pull/1923) was folded into the merged [#1812](https://github.com/mozarkai/optics-framework/pull/1812); [#2024](https://github.com/mozarkai/optics-framework/pull/2024) was closed with a maintainer write-up that turned it into [#2216](https://github.com/mozarkai/optics-framework/issues/2216), with my test as the acceptance test.
 
-**🟡 In review** (opened Dec 15, 2026): server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229)
+**🟡 In review** (opened Dec 15, 2026): server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215))
 
 **🛠️ Next:** [#2190](https://github.com/mozarkai/optics-framework/issues/2190), another follow-up the maintainer opened on my merged work
 
@@ -127,7 +127,9 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ### Pangolin (YC S25)
 
-**🟡 In review:** [newt #511](https://github.com/fosrl/newt/pull/511) a malformed server key no longer crashes the Newt agent or drops a working tunnel: the key is checked once, before anything is torn down, a design reworked with the issue's reporter in review (closes [#507](https://github.com/fosrl/newt/issues/507)) · [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response" (closes [#194](https://github.com/fosrl/cli/issues/194))
+**🟡 In review:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194))
+
+**Closed:** [newt #511](https://github.com/fosrl/newt/pull/511) checked a malformed server key once, before teardown, reworked twice with the issue's reporter in review; the maintainer had already fixed [#507](https://github.com/fosrl/newt/issues/507) locally and pushed his own commit, thanking me for the PR
 
 ### PostHog (YC W20)
 
