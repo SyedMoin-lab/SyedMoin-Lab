@@ -39,7 +39,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
 </p>
 
-**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 54 pull requests across 8 companies so far: **30 merged**.
+**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 54 pull requests across 8 companies so far: **31 merged**.
 
 | Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|
@@ -50,8 +50,8 @@ I build products end to end: the screens people use, the APIs and data behind th
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 3 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 1 | 1 |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 1 |
-| [Pangolin](https://github.com/fosrl) (YC S25) | – | 1 | – |
-| **Total** | **30** | **17** | **2** |
+| [Pangolin](https://github.com/fosrl) (YC S25) | 1 | – | – |
+| **Total** | **31** | **16** | **2** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -128,7 +128,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ### Pangolin (YC S25)
 
-**🟡 In review:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194))
+**✅ Merged:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194)), then approved and merged it (Dec 16, 2026 · 8:05 PM IST)
 
 **Closed:** [newt #511](https://github.com/fosrl/newt/pull/511) checked a malformed server key once, before teardown, reworked twice with the issue's reporter in review; the maintainer had already fixed [#507](https://github.com/fosrl/newt/issues/507) locally and pushed his own commit, thanking me for the PR
 
