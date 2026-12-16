@@ -39,11 +39,11 @@ I build products end to end: the screens people use, the APIs and data behind th
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
 </p>
 
-**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 52 pull requests across 8 companies so far: **29 merged**.
+**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 52 pull requests across 8 companies so far: **30 merged**.
 
 | Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 24 | 10 | – |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 9 | – |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | 1 | – |
@@ -51,7 +51,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 1 | 1 |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 1 |
 | [Pangolin](https://github.com/fosrl) (YC S25) | – | 1 | – |
-| **Total** | **29** | **18** | **2** |
+| **Total** | **30** | **17** | **2** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -67,10 +67,11 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 🏆 **#2 of 60** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 101.75, up from #7; board updated Dec 15, 2026) · 📌 **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · 🐞 **Filed 16 issues**, 14 of them with my own fix
 
-**✅ Merged: 24 pull requests** (times in IST)
+**✅ Merged: 25 pull requests** (times in IST)
 
 | Pull request | What it does | Merged |
 |---|---|---|
+| [#2244](https://github.com/mozarkai/optics-framework/pull/2244) | **Wait For Response on the Chrome Bridge driver**: checks the API call behind a click in the user's own signed-in Chrome. The maintainer built Set Network, Mock Response and passkeys on top of it before merging | Dec 16, 2026 · 6:29 PM |
 | [#1709](https://github.com/mozarkai/optics-framework/pull/1709) | Selenium tests can wait for network responses over WebDriver BiDi, as Playwright tests do | Dec 15, 2026 · 4:56 AM |
 | [#2047](https://github.com/mozarkai/optics-framework/pull/2047) | Decision models core, first used to clean up recordings | Dec 15, 2026 · 4:55 AM |
 | [#2132](https://github.com/mozarkai/optics-framework/pull/2132) | Dry runs warn when an API's `max_ms` is not below its request timeout | Dec 15, 2026 · 4:54 AM |
@@ -98,7 +99,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 **Closed:** [#1923](https://github.com/mozarkai/optics-framework/pull/1923) was folded into the merged [#1812](https://github.com/mozarkai/optics-framework/pull/1812); [#2024](https://github.com/mozarkai/optics-framework/pull/2024) was closed with a maintainer write-up that turned it into [#2216](https://github.com/mozarkai/optics-framework/issues/2216), with my test as the acceptance test.
 
-**🟡 In review:** **Wait For Response with no setup on every entry point**: `optics execute`, generated pytest and Robot suites, `optics live`, MCP and `optics doctor`, on Android (Appium) and web (Selenium) [#2241](https://github.com/mozarkai/optics-framework/pull/2241) (parts 1–4 of [#2190](https://github.com/mozarkai/optics-framework/issues/2190)) · **Lease browsers from a team's own Selenium Grid 4**: a device starts only when a Grid node has a free slot that fits it, matched by the Grid's own rules [#2242](https://github.com/mozarkai/optics-framework/pull/2242) (part 1 of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · **Wait For Response on the Chrome Bridge driver**: checks the API call behind a click in the user's own signed-in Chrome profile, the same way as Playwright, Selenium and Appium [#2244](https://github.com/mozarkai/optics-framework/pull/2244) (part 2 of [#2191](https://github.com/mozarkai/optics-framework/issues/2191)) · **Server-sent events in pages already open when Optics attaches**: an Electron app's first window and joined tabs, no reload needed [#2274](https://github.com/mozarkai/optics-framework/pull/2274) (part 2 of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215)) · Selenium network capture hardening: no leftovers after a failed attach, frame requests reach the right window [#2240](https://github.com/mozarkai/optics-framework/pull/2240) (part of [#2218](https://github.com/mozarkai/optics-framework/issues/2218))
+**🟡 In review:** **Wait For Response with no setup on every entry point**: `optics execute`, generated pytest and Robot suites, `optics live`, MCP and `optics doctor`, on Android (Appium) and web (Selenium) [#2241](https://github.com/mozarkai/optics-framework/pull/2241) (parts 1–4 of [#2190](https://github.com/mozarkai/optics-framework/issues/2190)) · **Lease browsers from a team's own Selenium Grid 4**: a device starts only when a Grid node has a free slot that fits it, matched by the Grid's own rules [#2242](https://github.com/mozarkai/optics-framework/pull/2242) (part 1 of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · **Server-sent events in pages already open when Optics attaches**: an Electron app's first window and joined tabs, no reload needed [#2274](https://github.com/mozarkai/optics-framework/pull/2274) (part 2 of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215)) · Selenium network capture hardening: no leftovers after a failed attach, frame requests reach the right window [#2240](https://github.com/mozarkai/optics-framework/pull/2240) (part of [#2218](https://github.com/mozarkai/optics-framework/issues/2218))
 
 **🛠️ Next:** [#2190](https://github.com/mozarkai/optics-framework/issues/2190), another follow-up the maintainer opened on my merged work
 
