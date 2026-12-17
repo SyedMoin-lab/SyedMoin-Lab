@@ -65,7 +65,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ### MOZARK · Optics Framework
 
-🏆 **#2 of 60** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 101.75, up from #7; board updated Dec 15, 2026) · 📌 **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · 🐞 **Filed 16 issues**, 14 of them with my own fix
+🏆 **#3 of 62** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 107.75, up from 101.75 after #2244 merged; board updated Dec 16, 2026) · 📌 **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · 🐞 **Filed 16 issues**, 14 of them with my own fix
 
 **✅ Merged: 25 pull requests** (times in IST)
 
