@@ -39,19 +39,19 @@ I build products end to end: the screens people use, the APIs and data behind th
 <img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
 </p>
 
-**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 57 pull requests across 8 companies so far: **31 merged**.
+**I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 57 pull requests across 8 companies so far: **32 merged**.
 
 | Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
 |---|:-:|:-:|:-:|
 | [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 12 | – |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
-| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 1 | 1 | – |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 2 | – | – |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 3 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 1 | 1 |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 1 |
 | [Pangolin](https://github.com/fosrl) (YC S25) | 1 | – | – |
-| **Total** | **31** | **19** | **2** |
+| **Total** | **32** | **18** | **2** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -140,7 +140,7 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 **✅ Merged:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, merged by the maintainer (Dec 13, 2026 · 2:38 PM)
 
-**🟡 In review:** [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh, with live Senpi QA
+**✅ Merged:** [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh: both of my commits landed on dev, under my name, through the maintainers' [#17531](https://github.com/code-yeongyu/oh-my-openagent/pull/17531) (Dec 21, 2026 · 12:48 PM)
 
 ### Payload (YC S22)
 
