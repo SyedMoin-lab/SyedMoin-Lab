@@ -7,7 +7,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 59 pull requests across 8 companies, 32 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 62 pull requests across 9 companies, 32 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -28,11 +28,11 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 59 pull requests across 8 companies so far: **32 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 62 pull requests across 9 companies so far: **32 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 14 | – |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 16 | – |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 2 | – | – |
@@ -40,20 +40,21 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 1 | – |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 1 |
 | [Pangolin](https://github.com/fosrl) (YC S25) | 1 | – | – |
-| **Total** | **32** | **20** | **1** |
+| [Better Auth](https://github.com/better-auth/better-auth) | – | 1 | – |
+| **Total** | **32** | **23** | **1** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 - **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
 - **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
-- **I find bugs nobody reported.** 25 issues filed at Optics, 14 of them with my own fix.
+- **I find bugs nobody reported.** 27 issues filed at Optics, 16 of them with my own fix.
 - **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
 - **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
 - **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
 
 #### MOZARK · Optics Framework
 
-**#3 of 62** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 107.75, up from 101.75 after #2244 merged; board updated Dec 16, 2026) · **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · **Filed 25 issues**, 14 of them with my own fix
+**#3 of 62** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 107.75, up from 101.75 after #2244 merged; board updated Dec 16, 2026) · **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · **Filed 27 issues**, 16 of them with my own fix
 
 <details>
 <summary><b>25 merged</b> &nbsp;·&nbsp; full list</summary>
@@ -95,9 +96,9 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>14 in review</b> &nbsp;·&nbsp; full list</summary>
+<summary><b>16 in review</b> &nbsp;·&nbsp; full list</summary>
 
-**Repeated response headers on Selenium**: Wait For Response on Chrome and Edge now joins a header the server sends twice, as the browser does, instead of returning "a\nb" [#2466](https://github.com/mozarkai/optics-framework/pull/2466) (fixes my own issue [#2464](https://github.com/mozarkai/optics-framework/issues/2464)) · **A popup that closes itself no longer ends the run**: on the chrome driver with response capture, the run carries on in the page that opened the popup [#2467](https://github.com/mozarkai/optics-framework/pull/2467) (fixes my own issue [#2465](https://github.com/mozarkai/optics-framework/issues/2465)) · **Dry run refuses a Wait For Response that every run refuses**: bad status, method, condition, JSONPath or timeout now fail at `optics dry_run`, not mid-run [#2423](https://github.com/mozarkai/optics-framework/pull/2423) (closes my own issue [#2416](https://github.com/mozarkai/optics-framework/issues/2416)) · **MCP sessions read a project's API files on start**: a local MCP session now loads the project's APIs [#2424](https://github.com/mozarkai/optics-framework/pull/2424) (part of [#2317](https://github.com/mozarkai/optics-framework/issues/2317)) · **Delete and HEAD checks on the default driver**: Wait For Response now sees a fetch answered 204, 205, 304 or HEAD on Playwright with Chromium, which it used to drop [#2415](https://github.com/mozarkai/optics-framework/pull/2415) (fixes my own issue [#2410](https://github.com/mozarkai/optics-framework/issues/2410)) · **Wait For Response with no setup on every entry point**: `optics execute`, generated pytest and Robot suites, `optics live`, MCP and `optics doctor`, on Android (Appium) and web (Selenium) [#2241](https://github.com/mozarkai/optics-framework/pull/2241) (parts 1–4 of [#2190](https://github.com/mozarkai/optics-framework/issues/2190)) · **Lease browsers from a team's own Selenium Grid 4**: a device starts only when a Grid node has a free slot that fits it, matched by the Grid's own rules [#2242](https://github.com/mozarkai/optics-framework/pull/2242) (part 1 of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · **Server-sent events in pages already open when Optics attaches**: an Electron app's first window and joined tabs, no reload needed [#2274](https://github.com/mozarkai/optics-framework/pull/2274) (part 2 of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215)) · Selenium network capture hardening: no leftovers after a failed attach, frame requests reach the right window [#2240](https://github.com/mozarkai/optics-framework/pull/2240) (part of [#2218](https://github.com/mozarkai/optics-framework/issues/2218))
+**Launch around a stuck iframe**: on Playwright with an existing browser, `Launch App` no longer waits on a chat, ad or payment widget that has stopped answering; it goes on with a warning and the run ends normally [#2470](https://github.com/mozarkai/optics-framework/pull/2470) (fixes my own issue [#2468](https://github.com/mozarkai/optics-framework/issues/2468)) · **Keep the window Switch Window chose**: a slow new tab no longer takes the run over after `Switch Window` [#2471](https://github.com/mozarkai/optics-framework/pull/2471) (fixes my own issue [#2469](https://github.com/mozarkai/optics-framework/issues/2469)) · **Repeated response headers on Selenium**: Wait For Response on Chrome and Edge now joins a header the server sends twice, as the browser does, instead of returning "a\nb" [#2466](https://github.com/mozarkai/optics-framework/pull/2466) (fixes my own issue [#2464](https://github.com/mozarkai/optics-framework/issues/2464)) · **A popup that closes itself no longer ends the run**: on the chrome driver with response capture, the run carries on in the page that opened the popup [#2467](https://github.com/mozarkai/optics-framework/pull/2467) (fixes my own issue [#2465](https://github.com/mozarkai/optics-framework/issues/2465)) · **Dry run refuses a Wait For Response that every run refuses**: bad status, method, condition, JSONPath or timeout now fail at `optics dry_run`, not mid-run [#2423](https://github.com/mozarkai/optics-framework/pull/2423) (closes my own issue [#2416](https://github.com/mozarkai/optics-framework/issues/2416)) · **MCP sessions read a project's API files on start**: a local MCP session now loads the project's APIs [#2424](https://github.com/mozarkai/optics-framework/pull/2424) (part of [#2317](https://github.com/mozarkai/optics-framework/issues/2317)) · **Delete and HEAD checks on the default driver**: Wait For Response now sees a fetch answered 204, 205, 304 or HEAD on Playwright with Chromium, which it used to drop [#2415](https://github.com/mozarkai/optics-framework/pull/2415) (fixes my own issue [#2410](https://github.com/mozarkai/optics-framework/issues/2410)) · **Wait For Response with no setup on every entry point**: `optics execute`, generated pytest and Robot suites, `optics live`, MCP and `optics doctor`, on Android (Appium) and web (Selenium) [#2241](https://github.com/mozarkai/optics-framework/pull/2241) (parts 1–4 of [#2190](https://github.com/mozarkai/optics-framework/issues/2190)) · **Lease browsers from a team's own Selenium Grid 4**: a device starts only when a Grid node has a free slot that fits it, matched by the Grid's own rules [#2242](https://github.com/mozarkai/optics-framework/pull/2242) (part 1 of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · **Server-sent events in pages already open when Optics attaches**: an Electron app's first window and joined tabs, no reload needed [#2274](https://github.com/mozarkai/optics-framework/pull/2274) (part 2 of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215)) · Selenium network capture hardening: no leftovers after a failed attach, frame requests reach the right window [#2240](https://github.com/mozarkai/optics-framework/pull/2240) (part of [#2218](https://github.com/mozarkai/optics-framework/issues/2218))
 
 </details>
 
@@ -157,6 +158,13 @@ Times in IST.
 <summary><b>Oh My OpenAgent by Sisyphus Labs (YC W27)</b> &nbsp;·&nbsp; 2 merged</summary>
 
 **Merged:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, merged by the maintainer (Dec 13, 2026 · 2:38 PM) · [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh: both of my commits landed on dev, under my name, through the maintainers' [#17531](https://github.com/code-yeongyu/oh-my-openagent/pull/17531) (Dec 21, 2026 · 12:48 PM)
+
+</details>
+
+<details>
+<summary><b>Better Auth</b> &nbsp;·&nbsp; 1 in review</summary>
+
+**In review:** [#13580](https://github.com/better-auth/better-auth/pull/13580) SSO now reports a redirect from an OIDC endpoint as `oidc_endpoint_redirect` on runtimes that return an opaque redirect (status 0, no `Location`), for discovery, token, UserInfo and JWKS; part of [#12914](https://github.com/better-auth/better-auth/issues/12914)
 
 </details>
 
