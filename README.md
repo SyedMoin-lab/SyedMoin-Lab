@@ -176,10 +176,6 @@ I build products end to end: the screens people use, the APIs and data behind th
 
 ## 📈 Activity
 
-<p align="center">
-<img src="https://ghchart.rshah.org/7C3AED/SyedMoin-lab" alt="Contribution graph" width="100%" />
-</p>
-
 **Pull requests by project** (live counts)
 
 | Project | Opened | Merged | In review |
