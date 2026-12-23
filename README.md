@@ -1,18 +1,18 @@
-<!-- Banner goes here -->
-
+<!-- Banner: drop the new banner image in here when it's ready -->
 <div align="center">
 
-# Syed Moinuddin
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"><img src="./assets/header-light.svg" alt="Syed Moinuddin, Senior AI Engineer in Bengaluru. AI, full-stack, UI/UX and infra." width="100%"></picture>
 
-**Senior AI Engineer · Bengaluru, India**
+<sub><a href="https://syedmoinuddin.com">syedmoinuddin.com</a> &nbsp;/&nbsp; <a href="https://www.linkedin.com/in/syed-moinuddin106/">LinkedIn</a> &nbsp;/&nbsp; <a href="mailto:syedmoinuddin106@gmail.com">Email</a> &nbsp;/&nbsp; <a href="https://ui.cortexcn.dev">Cortexcn</a></sub>
 
-I own AI products end to end: the agents and LLM systems at the core, the full-stack app around them, the UI/UX people touch, and the cloud infrastructure they run on.
+<br><br>
 
-[Portfolio](https://syedmoinuddin.com) · [LinkedIn](https://www.linkedin.com/in/syed-moinuddin106/) · [Email](mailto:syedmoinuddin106@gmail.com) · [Cortexcn](https://ui.cortexcn.dev)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><img src="./assets/stats-light.svg" alt="59 open-source PRs, 32 merged, 8 companies, #3 of 62 on the Optics leaderboard, 25 issues filed, 26 templates and kits" width="100%"></picture>
 
 </div>
+<br>
 
-## 🧠 What I do
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-do-dark.svg"><img src="./assets/section-do-light.svg" alt="01 What I do" width="100%"></picture>
 
 | | |
 |---|---|
@@ -24,7 +24,7 @@ I own AI products end to end: the agents and LLM systems at the core, the full-s
 | **Experience** | 3+ years shipping full-stack AI products, agents and MCP servers |
 
 <details>
-<summary><b>What I build, layer by layer</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-layers-dark.svg"><img src="./assets/pill-layers-light.svg" alt="What I build, layer by layer"></picture></summary>
 
 | Layer | What I do | Where to see it |
 |---|---|---|
@@ -37,18 +37,13 @@ I own AI products end to end: the agents and LLM systems at the core, the full-s
 
 </details>
 
-## 🔀 Open source
+<br>
 
-<p>
-<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=open%20source%20PRs&style=for-the-badge&color=7C3AED&labelColor=1F2937" alt="Open source PRs" />
-<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=merged&style=for-the-badge&color=16A34A&labelColor=1F2937" alt="Merged PRs" />
-<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Afalse%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20review&style=for-the-badge&color=FACC15&labelColor=1F2937" alt="PRs in review" />
-<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=for-the-badge&color=64748B&labelColor=1F2937" alt="PRs in progress" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-oss-dark.svg"><img src="./assets/section-oss-light.svg" alt="02 Open source" width="100%"></picture>
 
 **I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge.** 59 pull requests across 8 companies so far: **32 merged**.
 
-| Company | ✅ Merged | 🟡 In review | 🛠️ In progress |
+| Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
 | [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 14 | – |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | – |
@@ -63,23 +58,23 @@ I own AI products end to end: the agents and LLM systems at the core, the full-s
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 <details open>
-<summary><b>What sets my work apart</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-apart-dark.svg"><img src="./assets/pill-apart-light.svg" alt="What sets my work apart"></picture></summary>
 
-- 🧪 **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
-- 🚀 **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
-- 🔍 **I find bugs nobody reported.** 25 issues filed at Optics, 14 of them with my own fix.
-- 🛠️ **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
-- 🤝 **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
-- 👀 **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
+- **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
+- **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
+- **I find bugs nobody reported.** 25 issues filed at Optics, 14 of them with my own fix.
+- **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
+- **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
+- **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
 
 </details>
 
-### MOZARK · Optics Framework
+#### MOZARK · Optics Framework
 
-🏆 **#3 of 62** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 107.75, up from 101.75 after #2244 merged; board updated Dec 16, 2026) · 📌 **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · 🐞 **Filed 25 issues**, 14 of them with my own fix
+**#3 of 62** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 107.75, up from 101.75 after #2244 merged; board updated Dec 16, 2026) · **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · **Filed 25 issues**, 14 of them with my own fix
 
 <details>
-<summary><b>✅ Merged: 25 pull requests</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-merged-dark.svg"><img src="./assets/pill-merged-light.svg" alt="All 25 merged pull requests"></picture></summary>
 
 Times in IST.
 
@@ -111,25 +106,27 @@ Times in IST.
 | [#1613](https://github.com/mozarkai/optics-framework/pull/1613) | A secret's `@:` prefix no longer leaks into browser prompts or test reports (fixes my own bug report [#1611](https://github.com/mozarkai/optics-framework/issues/1611)) | Dec 7, 2026 · 4:58 AM |
 | [#883](https://github.com/mozarkai/optics-framework/pull/883) | Wait For Response: tests can check the API response behind a click, not just the screen | Dec 5, 2026 · 8:08 AM |
 
+
+
 **Closed:** [#1923](https://github.com/mozarkai/optics-framework/pull/1923) was folded into the merged [#1812](https://github.com/mozarkai/optics-framework/pull/1812); [#2024](https://github.com/mozarkai/optics-framework/pull/2024) was closed with a maintainer write-up that turned it into [#2216](https://github.com/mozarkai/optics-framework/issues/2216), with my test as the acceptance test. I withdrew [#1916](https://github.com/mozarkai/optics-framework/pull/1916) and [#1921](https://github.com/mozarkai/optics-framework/pull/1921) because earlier PRs fixed the same issues ([#1853](https://github.com/mozarkai/optics-framework/pull/1853), [#1846](https://github.com/mozarkai/optics-framework/pull/1846)).
 
 </details>
 
 <details>
-<summary><b>🟡 In review: 14 pull requests</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-review-dark.svg"><img src="./assets/pill-review-light.svg" alt="All 14 pull requests in review"></picture></summary>
 
 **Repeated response headers on Selenium**: Wait For Response on Chrome and Edge now joins a header the server sends twice, as the browser does, instead of returning "a\nb" [#2466](https://github.com/mozarkai/optics-framework/pull/2466) (fixes my own issue [#2464](https://github.com/mozarkai/optics-framework/issues/2464)) · **A popup that closes itself no longer ends the run**: on the chrome driver with response capture, the run carries on in the page that opened the popup [#2467](https://github.com/mozarkai/optics-framework/pull/2467) (fixes my own issue [#2465](https://github.com/mozarkai/optics-framework/issues/2465)) · **Dry run refuses a Wait For Response that every run refuses**: bad status, method, condition, JSONPath or timeout now fail at `optics dry_run`, not mid-run [#2423](https://github.com/mozarkai/optics-framework/pull/2423) (closes my own issue [#2416](https://github.com/mozarkai/optics-framework/issues/2416)) · **MCP sessions read a project's API files on start**: a local MCP session now loads the project's APIs [#2424](https://github.com/mozarkai/optics-framework/pull/2424) (part of [#2317](https://github.com/mozarkai/optics-framework/issues/2317)) · **Delete and HEAD checks on the default driver**: Wait For Response now sees a fetch answered 204, 205, 304 or HEAD on Playwright with Chromium, which it used to drop [#2415](https://github.com/mozarkai/optics-framework/pull/2415) (fixes my own issue [#2410](https://github.com/mozarkai/optics-framework/issues/2410)) · **Wait For Response with no setup on every entry point**: `optics execute`, generated pytest and Robot suites, `optics live`, MCP and `optics doctor`, on Android (Appium) and web (Selenium) [#2241](https://github.com/mozarkai/optics-framework/pull/2241) (parts 1–4 of [#2190](https://github.com/mozarkai/optics-framework/issues/2190)) · **Lease browsers from a team's own Selenium Grid 4**: a device starts only when a Grid node has a free slot that fits it, matched by the Grid's own rules [#2242](https://github.com/mozarkai/optics-framework/pull/2242) (part 1 of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · **Server-sent events in pages already open when Optics attaches**: an Electron app's first window and joined tabs, no reload needed [#2274](https://github.com/mozarkai/optics-framework/pull/2274) (part 2 of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215)) · Selenium network capture hardening: no leftovers after a failed attach, frame requests reach the right window [#2240](https://github.com/mozarkai/optics-framework/pull/2240) (part of [#2218](https://github.com/mozarkai/optics-framework/issues/2218))
 
 </details>
 
-**🛠️ Next:** [#2190](https://github.com/mozarkai/optics-framework/issues/2190), another follow-up the maintainer opened on my merged work
+**Next:** [#2190](https://github.com/mozarkai/optics-framework/issues/2190), another follow-up the maintainer opened on my merged work
 
-### More companies
+#### More companies
 
 <details>
-<summary><b>Akon Labs · GitNexus (YC S26)</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-co-gitnexus-dark.svg"><img src="./assets/pill-co-gitnexus-light.svg" alt="Akon Labs · GitNexus (YC S26)"></picture></summary>
 
-**✅ Merged** (times in IST)
+**Merged** (times in IST)
 
 | Pull request | What it does | Merged |
 |---|---|---|
@@ -138,83 +135,79 @@ Times in IST.
 | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473) | `analyze` no longer hangs on large Java repos. The reporter confirmed it on 5 production codebases: **34+ hours down to about 5 minutes** | Dec 5, 2026 · 9:20 PM |
 | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440) | Made a flaky CI test deterministic | Dec 4, 2026 · 8:21 PM |
 
-**🟡 In review:** [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds
+**In review:** [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds
 
 </details>
 
 <details>
-<summary><b>SigNoz (YC W21)</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-co-signoz-dark.svg"><img src="./assets/pill-co-signoz-light.svg" alt="SigNoz (YC W21)"></picture></summary>
 
-**🟡 In review:** [#13873](https://github.com/SigNoz/signoz/pull/13873) alert links that filter on the keys behind aliased labels · [#13889](https://github.com/SigNoz/signoz/pull/13889) shows the number of matching logs next to the chart toggle · [#503](https://github.com/SigNoz/signoz-mcp-server/pull/503) the MCP server runs without an API key against a SigNoz that impersonates
+**In review:** [#13873](https://github.com/SigNoz/signoz/pull/13873) alert links that filter on the keys behind aliased labels · [#13889](https://github.com/SigNoz/signoz/pull/13889) shows the number of matching logs next to the chart toggle · [#503](https://github.com/SigNoz/signoz-mcp-server/pull/503) the MCP server runs without an API key against a SigNoz that impersonates
 
 </details>
 
 <details>
-<summary><b>OpenWork (YC S26)</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-co-openwork-dark.svg"><img src="./assets/pill-co-openwork-light.svg" alt="OpenWork (YC S26)"></picture></summary>
 
-**🟡 In review:** [#8222](https://github.com/different-ai/openwork/pull/8222) new sessions start on the calling session's model
+**In review:** [#8222](https://github.com/different-ai/openwork/pull/8222) new sessions start on the calling session's model
 
 **Closed:** [#8132](https://github.com/different-ai/openwork/pull/8132) sign in to remote MCP apps through the v2 chat engine; I closed it after the maintainers' [#8517](https://github.com/different-ai/openwork/pull/8517) shipped the same fix, and checked my sign-in scenarios pass on it
 
 </details>
 
 <details>
-<summary><b>Pangolin (YC S25)</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-co-pangolin-dark.svg"><img src="./assets/pill-co-pangolin-light.svg" alt="Pangolin (YC S25)"></picture></summary>
 
-**✅ Merged:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194)), then approved and merged it (Dec 16, 2026 · 8:05 PM IST)
+**Merged:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194)), then approved and merged it (Dec 16, 2026 · 8:05 PM IST)
 
 **Closed:** [newt #511](https://github.com/fosrl/newt/pull/511) checked a malformed server key once, before teardown, reworked twice with the issue's reporter in review; the maintainer had already fixed [#507](https://github.com/fosrl/newt/issues/507) locally and pushed his own commit, thanking me for the PR
 
 </details>
 
 <details>
-<summary><b>PostHog (YC W20)</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-co-posthog-dark.svg"><img src="./assets/pill-co-posthog-light.svg" alt="PostHog (YC W20)"></picture></summary>
 
-**🟡 In review:** [#150398](https://github.com/PostHog/posthog/pull/150398) broadcast test emails honor the "track opens/clicks" settings (opened Dec 11, 2026 · 12:39 PM)
-
-</details>
-
-<details>
-<summary><b>Oh My OpenAgent by Sisyphus Labs (YC W27)</b></summary>
-
-**✅ Merged:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, merged by the maintainer (Dec 13, 2026 · 2:38 PM) · [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh: both of my commits landed on dev, under my name, through the maintainers' [#17531](https://github.com/code-yeongyu/oh-my-openagent/pull/17531) (Dec 21, 2026 · 12:48 PM)
+**In review:** [#150398](https://github.com/PostHog/posthog/pull/150398) broadcast test emails honor the "track opens/clicks" settings (opened Dec 11, 2026 · 12:39 PM)
 
 </details>
 
 <details>
-<summary><b>Payload (YC S22)</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-co-omo-dark.svg"><img src="./assets/pill-co-omo-light.svg" alt="Oh My OpenAgent by Sisyphus Labs (YC W27)"></picture></summary>
 
-**🛠️ In progress:** [#20431](https://github.com/payloadcms/payload/pull/20431) the mobile nav close button gets an accessible name and a visible focus ring (opened Dec 11, 2026 · 11:23 AM)
+**Merged:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, merged by the maintainer (Dec 13, 2026 · 2:38 PM) · [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh: both of my commits landed on dev, under my name, through the maintainers' [#17531](https://github.com/code-yeongyu/oh-my-openagent/pull/17531) (Dec 21, 2026 · 12:48 PM)
 
 </details>
 
-## 🧩 Cortexcn
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-co-payload-dark.svg"><img src="./assets/pill-co-payload-light.svg" alt="Payload (YC S22)"></picture></summary>
+
+**In progress:** [#20431](https://github.com/payloadcms/payload/pull/20431) the mobile nav close button gets an accessible name and a visible focus ring (opened Dec 11, 2026 · 11:23 AM)
+
+</details>
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-cortexcn-dark.svg"><img src="./assets/section-cortexcn-light.svg" alt="03 Cortexcn" width="100%"></picture>
 
 My own UI library, listed in the official [shadcn/ui directory](https://ui.shadcn.com/docs/directory): components, **17 website templates and 9 dashboard kits**, each a Next.js 16 project the buyer owns. I design and build every one, from the hero animation to the last legal page.
 
-<details open>
-<summary><b>New website templates (Dec 2026)</b></summary>
-
-Each template is designed around one real kind of product, with a hero that shows what the product does instead of a stock illustration.
+**New website templates, Dec 2026.** Each one is designed around a real kind of product, with a hero that shows what the product does instead of a stock illustration.
 
 | Template | Built for | The idea behind the design | Pages | |
 |---|---|---|:-:|---|
-| **[Switchgrass](https://switchgrass.cortexcn.dev)** | Software that finds land where the power grid has room | An engraved landscape in the hero that lights up the parcels you could build on | 20 | [Template](https://ui.cortexcn.dev/templates/switchgrass) |
-| **[Counterfoil](https://counterfoil.cortexcn.dev)** | Software that answers quote requests and follows them up | A quote ticket in the hero whose stub tears off as it is sent | 23 | [Template](https://ui.cortexcn.dev/templates/counterfoil) |
+| **[Switchgrass](https://switchgrass.cortexcn.dev)** | Software that finds land where the power grid has room | An engraved landscape that lights up the parcels you could build on | 20 | [Template](https://ui.cortexcn.dev/templates/switchgrass) |
+| **[Counterfoil](https://counterfoil.cortexcn.dev)** | Software that answers quote requests and follows them up | A quote ticket whose stub tears off as it is sent | 23 | [Template](https://ui.cortexcn.dev/templates/counterfoil) |
 | **[Shiplap](https://shiplap.cortexcn.dev)** | Software that checks building plans before they go to the city | A floor plan whose review comments get answered until it is stamped | 19 | [Template](https://ui.cortexcn.dev/templates/shiplap) |
 | **[Windowseat](https://windowseat.cortexcn.dev)** | Software that takes the paperwork off senior living homes | Museum paintings and window light that follows the visitor's time of day | 22 | [Template](https://ui.cortexcn.dev/templates/windowseat) |
 | **[Shimstock](https://shimstock.cortexcn.dev)** | Teams that build hardware | A drone that assembles itself as you scroll, part drawings made in code | 24 | [Template](https://ui.cortexcn.dev/templates/shimstock) |
-| **[Pennyweight](https://pennyweight.cortexcn.dev)** | Company spending where people and AI agents both have cards | A balance scale in the hero that weighs each purchase | 33 | [Template](https://ui.cortexcn.dev/templates/pennyweight) |
-| **[Makegood](https://makegood.cortexcn.dev)** | An AI agent that wins back denied health insurance claims | A claim slip in the hero that turns from Denied to Paid | 20 | [Template](https://ui.cortexcn.dev/templates/makegood) |
+| **[Pennyweight](https://pennyweight.cortexcn.dev)** | Company spending where people and AI agents both have cards | A balance scale that weighs each purchase | 33 | [Template](https://ui.cortexcn.dev/templates/pennyweight) |
+| **[Makegood](https://makegood.cortexcn.dev)** | An AI agent that wins back denied health insurance claims | A claim slip that turns from Denied to Paid | 20 | [Template](https://ui.cortexcn.dev/templates/makegood) |
 | **[Plumbline](https://plumbline.cortexcn.dev)** | Tracking what AI agent runs cost and whether they finished the job | Its dashboard drawn live in the hero | 20 | [Template](https://ui.cortexcn.dev/templates/plumbline) |
-| **[Holdfast](https://holdfast.cortexcn.dev)** | An AI security product | A lamp board in the hero and a page that walks through the console | 23 | [Template](https://ui.cortexcn.dev/templates/holdfast) |
+| **[Holdfast](https://holdfast.cortexcn.dev)** | An AI security product | A lamp board and a page that walks through the console | 23 | [Template](https://ui.cortexcn.dev/templates/holdfast) |
 | **[Quayside](https://quayside.cortexcn.dev)** | AI agents that run a freight back office | Brush artwork painted live in the browser | 29 | [Template](https://ui.cortexcn.dev/templates/quayside) |
-| **[Crumbtrail](https://crumbtrail.cortexcn.dev)** | A company memory product | The home page in three styles to pick from: warm, neubrutalist, minimal | 18 | [Template](https://ui.cortexcn.dev/templates/crumbtrail) |
-
-</details>
+| **[Crumbtrail](https://crumbtrail.cortexcn.dev)** | A company memory product | The home page in three styles: warm, neubrutalist, minimal | 18 | [Template](https://ui.cortexcn.dev/templates/crumbtrail) |
 
 <details>
-<summary><b>Dashboard kits</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-kits-dark.svg"><img src="./assets/pill-kits-light.svg" alt="9 dashboard kits"></picture></summary>
 
 | Kit | What it is | |
 |---|---|---|
@@ -224,20 +217,22 @@ Each template is designed around one real kind of product, with a hero that show
 | **[Heardline](https://ui.cortexcn.dev/previews/heardline)** | Care quality for therapy practices: did every client feel heard, and who follows up | [Kit](https://ui.cortexcn.dev/templates/heardline) |
 | **[Tansy](https://ui.cortexcn.dev/previews/tansy)** | Personal finance: budgets, goals, recurring bills and an assistant that answers from the numbers | [Kit](https://ui.cortexcn.dev/templates/tansy) |
 | **[Florin](https://ui.cortexcn.dev/previews/florin)** | Invoicing and payments: invoices, estimates, payment links and payouts | [Kit](https://ui.cortexcn.dev/templates/florin) |
-| **[Quire](https://ui.cortexcn.dev/previews/quire)** | A docs workspace: collections, review dates, releases and what people read | [Kit](https://ui.cortexcn.dev/templates/quire) |
+| **[Quire](https://ui.cortexcn.dev/templates/quire)** | A docs workspace: collections, review dates, releases and what people read | [Kit](https://ui.cortexcn.dev/templates/quire) |
 | **[Muster](https://ui.cortexcn.dev/templates/people-dashboard-kit)** | People ops for startup teams: check-ins, time off, onboarding and timesheets | [Kit](https://ui.cortexcn.dev/templates/people-dashboard-kit) |
 | **[Project Dashboard Kit](https://ui.cortexcn.dev/templates/project-dashboard-kit)** | Projects: deadline forecasts, kanban, timeline and team workload | [Kit](https://ui.cortexcn.dev/templates/project-dashboard-kit) |
 
 </details>
 
 <details>
-<summary><b>Earlier templates</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-earlier-dark.svg"><img src="./assets/pill-earlier-light.svg" alt="Earlier templates"></picture></summary>
 
 [Shipkin](https://ui.cortexcn.dev/templates/shipkin) (41-page AI agents site) · [AI Infra](https://ui.cortexcn.dev/templates/ai-infra) · [Data Checks](https://ui.cortexcn.dev/templates/data-checks) · [Team Workspace](https://ui.cortexcn.dev/templates/team-workspace) · [Simplistic SaaS](https://ui.cortexcn.dev/templates/simplistic-saas) · [Portfolio](https://ui.cortexcn.dev/templates/portfolio) (free)
 
 </details>
 
-## 🚀 Products I'm building
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-products-dark.svg"><img src="./assets/section-products-light.svg" alt="04 Products I am building" width="100%"></picture>
 
 | Product | In simple terms | Status |
 |---|---|---|
@@ -246,17 +241,14 @@ Each template is designed around one real kind of product, with a hero that show
 | **Invar** | Upgrades your code to a new AI SDK version and opens a pull request only when it can prove nothing broke | Pre-launch |
 | **SuperKalam 180** | Reads a handwritten 3-hour UPSC paper and shows where the student starts losing marks | [Live demo](https://superkalam180.syedmoinuddin.com) |
 | **Data Hall Planner** | Describe a data-center room in plain words and AI lays out the servers, checking power and cooling | [Live demo](https://archilabs.syedmoinuddin.com) |
+<br>
 
-## 🛠️ Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-stack-dark.svg"><img src="./assets/section-stack-light.svg" alt="05 Stack" width="100%"></picture>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,react,nextjs,nodejs,express,fastapi,tailwind&perline=11" alt="Languages and frameworks" />
-<br/>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,supabase,aws,docker,cloudflare,vercel,githubactions,git&perline=11" alt="Data and infrastructure" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="AI, models, frontend, backend, data, infra and testing tools" width="100%"></picture>
 
 <details>
-<summary><b>Full stack, by area</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pill-stacktable-dark.svg"><img src="./assets/pill-stacktable-light.svg" alt="Full stack, by area"></picture></summary>
 
 | Area | Tools |
 |---|---|
@@ -274,7 +266,18 @@ Each template is designed around one real kind of product, with a hero that show
 
 </details>
 
-## 📈 Activity
+
+<!-- skill icons (kept for reference): <p align="center"> <img src="https://skillicons.dev/icons?i=ts,js,py,go,rust,react,nextjs,nodejs,express,fastapi,tailwind&perline=11" alt="Languages and frameworks" /> <br/> <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,kafka,supabase,aws,docker,cloudflare,vercel,githubactions,git&perline=11" alt="Data and infrastructure" /> </p> -->
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/section-activity-dark.svg"><img src="./assets/section-activity-light.svg" alt="06 Activity" width="100%"></picture>
+
+<p>
+<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=open%20source%20PRs&style=flat-square&color=30363D&labelColor=0D1117" alt="Open source PRs" />
+<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=merged&style=flat-square&color=6D28D9&labelColor=0D1117" alt="Merged PRs" />
+<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Afalse%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20review&style=flat-square&color=30363D&labelColor=0D1117" alt="PRs in review" />
+<img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Aopen%20draft%3Atrue%20author%3ASyedMoin-lab%20-user%3ASyedMoin-lab%20-user%3ACortexcn&label=in%20progress&style=flat-square&color=30363D&labelColor=0D1117" alt="PRs in progress" />
+</p>
 
 **Pull requests by project** (live counts)
 
