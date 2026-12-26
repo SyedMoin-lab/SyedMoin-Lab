@@ -36,14 +36,14 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 2 | – | – |
-| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 3 | – |
+| [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 1 | – |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 1 |
 | [Pangolin](https://github.com/fosrl) (YC S25) | 1 | – | – |
 | [Better Auth](https://github.com/better-auth/better-auth) | – | 1 | – |
 | [microsandbox](https://github.com/superradcompany/microsandbox) | – | 1 | – |
 | [Infisical](https://github.com/Infisical/infisical-mcp-server) (YC W23) | – | 1 | – |
-| **Total** | **32** | **26** | **1** |
+| **Total** | **32** | **25** | **1** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -125,9 +125,11 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>SigNoz (YC W21)</b> &nbsp;·&nbsp; 3 in review</summary>
+<summary><b>SigNoz (YC W21)</b> &nbsp;·&nbsp; 2 in review</summary>
 
-**In review:** [#13873](https://github.com/SigNoz/signoz/pull/13873) alert links that filter on the keys behind aliased labels · [#13889](https://github.com/SigNoz/signoz/pull/13889) shows the number of matching logs next to the chart toggle · [#503](https://github.com/SigNoz/signoz-mcp-server/pull/503) the MCP server runs without an API key against a SigNoz that impersonates
+**In review:** [#13873](https://github.com/SigNoz/signoz/pull/13873) alert links that filter on the keys behind aliased labels · [#13889](https://github.com/SigNoz/signoz/pull/13889) shows the number of matching logs next to the chart toggle
+
+**Closed:** [#503](https://github.com/SigNoz/signoz-mcp-server/pull/503) the MCP server runs without an API key against a SigNoz that impersonates; closed on Dec 26, 2026 when the maintainers closed every open PR in signoz-mcp-server, their own included
 
 </details>
 
