@@ -7,7 +7,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 66 pull requests across 11 companies, 32 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 92 pull requests across 14 companies, 32 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -28,35 +28,38 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 66 pull requests across 11 companies so far: **32 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 92 pull requests across 14 companies so far: **32 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
-| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 17 | – |
-| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 1 | – |
+| [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 18 | – |
+| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 4 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
-| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 2 | – | – |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 2 | 3 | – |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
-| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 1 | – |
-| [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 1 |
-| [Pangolin](https://github.com/fosrl) (YC S25) | 1 | – | – |
-| [Better Auth](https://github.com/better-auth/better-auth) | – | 1 | – |
-| [microsandbox](https://github.com/superradcompany/microsandbox) | – | 1 | – |
+| [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 4 | – |
+| [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 3 |
+| [Pangolin](https://github.com/fosrl) (YC S25) | 1 | 3 | – |
+| [Better Auth](https://github.com/better-auth/better-auth) | – | 4 | – |
+| [microsandbox](https://github.com/superradcompany/microsandbox) | – | 4 | – |
 | [Infisical](https://github.com/Infisical/infisical-mcp-server) (YC W23) | – | 1 | – |
-| **Total** | **32** | **25** | **1** |
+| [Reflex](https://github.com/reflex-dev/reflex) (YC W23) | – | 2 | – |
+| [DeepEval](https://github.com/confident-ai/deepeval) by Confident AI (YC W25) | – | 2 | – |
+| [LanceDB](https://github.com/lancedb/lancedb) (YC W22) | – | 1 | – |
+| **Total** | **32** | **49** | **3** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 - **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
 - **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
-- **I find bugs nobody reported.** 28 issues filed at Optics, 17 of them with my own fix.
+- **I find bugs nobody reported.** 36 issues filed: 29 at Optics (18 with my own fix), plus Reflex, LanceDB, React Email by Resend and OpenLLMetry by Traceloop.
 - **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
 - **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
 - **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
 
 #### MOZARK · Optics Framework
 
-**#3 of 62** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 107.75, up from 101.75 after #2244 merged; board updated Dec 16, 2026) · **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · **Filed 28 issues**, 17 of them with my own fix
+**#3 of 62** on the [Optics contributor leaderboard](https://optics-framework.org/leaderboard) (score 107.75, up from 101.75 after #2244 merged; board updated Dec 16, 2026) · **Assigned to me by the maintainer and merged:** server-sent events for Wait For Response ([#1460](https://github.com/mozarkai/optics-framework/issues/1460) → [#1587](https://github.com/mozarkai/optics-framework/pull/1587)) · **Filed 29 issues**, 18 of them with my own fix
 
 <details>
 <summary><b>25 merged</b> &nbsp;·&nbsp; full list</summary>
@@ -98,9 +101,9 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>17 in review</b> &nbsp;·&nbsp; full list</summary>
+<summary><b>18 in review</b> &nbsp;·&nbsp; full list</summary>
 
-**A script runs once**: `Execute Script` on Playwright no longer sends a POST twice and passes with `None` when the reply mentions a `return`; it now reports the script's own error [#2490](https://github.com/mozarkai/optics-framework/pull/2490) (fixes my own issue [#2480](https://github.com/mozarkai/optics-framework/issues/2480)) · **Launch around a stuck iframe**: on Playwright with an existing browser, `Launch App` no longer waits on a chat, ad or payment widget that has stopped answering; it goes on with a warning and the run ends normally [#2470](https://github.com/mozarkai/optics-framework/pull/2470) (fixes my own issue [#2468](https://github.com/mozarkai/optics-framework/issues/2468)) · **Keep the window Switch Window chose**: a slow new tab no longer takes the run over after `Switch Window` [#2471](https://github.com/mozarkai/optics-framework/pull/2471) (fixes my own issue [#2469](https://github.com/mozarkai/optics-framework/issues/2469)) · **Repeated response headers on Selenium**: Wait For Response on Chrome and Edge now joins a header the server sends twice, as the browser does, instead of returning "a\nb" [#2466](https://github.com/mozarkai/optics-framework/pull/2466) (fixes my own issue [#2464](https://github.com/mozarkai/optics-framework/issues/2464)) · **A popup that closes itself no longer ends the run**: on the chrome driver with response capture, the run carries on in the page that opened the popup [#2467](https://github.com/mozarkai/optics-framework/pull/2467) (fixes my own issue [#2465](https://github.com/mozarkai/optics-framework/issues/2465)) · **Dry run refuses a Wait For Response that every run refuses**: bad status, method, condition, JSONPath or timeout now fail at `optics dry_run`, not mid-run [#2423](https://github.com/mozarkai/optics-framework/pull/2423) (closes my own issue [#2416](https://github.com/mozarkai/optics-framework/issues/2416)) · **MCP sessions read a project's API files on start**: a local MCP session now loads the project's APIs [#2424](https://github.com/mozarkai/optics-framework/pull/2424) (part of [#2317](https://github.com/mozarkai/optics-framework/issues/2317)) · **Delete and HEAD checks on the default driver**: Wait For Response now sees a fetch answered 204, 205, 304 or HEAD on Playwright with Chromium, which it used to drop [#2415](https://github.com/mozarkai/optics-framework/pull/2415) (fixes my own issue [#2410](https://github.com/mozarkai/optics-framework/issues/2410)) · **Wait For Response with no setup on every entry point**: `optics execute`, generated pytest and Robot suites, `optics live`, MCP and `optics doctor`, on Android (Appium) and web (Selenium) [#2241](https://github.com/mozarkai/optics-framework/pull/2241) (parts 1–4 of [#2190](https://github.com/mozarkai/optics-framework/issues/2190)) · **Lease browsers from a team's own Selenium Grid 4**: a device starts only when a Grid node has a free slot that fits it, matched by the Grid's own rules [#2242](https://github.com/mozarkai/optics-framework/pull/2242) (part 1 of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · **Server-sent events in pages already open when Optics attaches**: an Electron app's first window and joined tabs, no reload needed [#2274](https://github.com/mozarkai/optics-framework/pull/2274) (part 2 of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (approved by a MOZARK reviewer, Dec 24) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215)) · Selenium network capture hardening: no leftovers after a failed attach, frame requests reach the right window [#2240](https://github.com/mozarkai/optics-framework/pull/2240) (part of [#2218](https://github.com/mozarkai/optics-framework/issues/2218))
+**Lowercase methods**: Wait For Response now matches a request sent as `patch` or `get`, not only `PATCH` [#2518](https://github.com/mozarkai/optics-framework/pull/2518) (fixes my own issue [#2517](https://github.com/mozarkai/optics-framework/issues/2517)) · **A script runs once**: `Execute Script` on Playwright no longer sends a POST twice and passes with `None` when the reply mentions a `return`; it now reports the script's own error [#2490](https://github.com/mozarkai/optics-framework/pull/2490) (fixes my own issue [#2480](https://github.com/mozarkai/optics-framework/issues/2480)) · **Launch around a stuck iframe**: on Playwright with an existing browser, `Launch App` no longer waits on a chat, ad or payment widget that has stopped answering; it goes on with a warning and the run ends normally [#2470](https://github.com/mozarkai/optics-framework/pull/2470) (fixes my own issue [#2468](https://github.com/mozarkai/optics-framework/issues/2468)) · **Keep the window Switch Window chose**: a slow new tab no longer takes the run over after `Switch Window` [#2471](https://github.com/mozarkai/optics-framework/pull/2471) (fixes my own issue [#2469](https://github.com/mozarkai/optics-framework/issues/2469)) · **Repeated response headers on Selenium**: Wait For Response on Chrome and Edge now joins a header the server sends twice, as the browser does, instead of returning "a\nb" [#2466](https://github.com/mozarkai/optics-framework/pull/2466) (fixes my own issue [#2464](https://github.com/mozarkai/optics-framework/issues/2464)) · **A popup that closes itself no longer ends the run**: on the chrome driver with response capture, the run carries on in the page that opened the popup [#2467](https://github.com/mozarkai/optics-framework/pull/2467) (fixes my own issue [#2465](https://github.com/mozarkai/optics-framework/issues/2465)) · **Dry run refuses a Wait For Response that every run refuses**: bad status, method, condition, JSONPath or timeout now fail at `optics dry_run`, not mid-run [#2423](https://github.com/mozarkai/optics-framework/pull/2423) (closes my own issue [#2416](https://github.com/mozarkai/optics-framework/issues/2416)) · **MCP sessions read a project's API files on start**: a local MCP session now loads the project's APIs [#2424](https://github.com/mozarkai/optics-framework/pull/2424) (part of [#2317](https://github.com/mozarkai/optics-framework/issues/2317)) · **Delete and HEAD checks on the default driver**: Wait For Response now sees a fetch answered 204, 205, 304 or HEAD on Playwright with Chromium, which it used to drop [#2415](https://github.com/mozarkai/optics-framework/pull/2415) (fixes my own issue [#2410](https://github.com/mozarkai/optics-framework/issues/2410)) · **Wait For Response with no setup on every entry point**: `optics execute`, generated pytest and Robot suites, `optics live`, MCP and `optics doctor`, on Android (Appium) and web (Selenium) [#2241](https://github.com/mozarkai/optics-framework/pull/2241) (parts 1–4 of [#2190](https://github.com/mozarkai/optics-framework/issues/2190)) · **Lease browsers from a team's own Selenium Grid 4**: a device starts only when a Grid node has a free slot that fits it, matched by the Grid's own rules [#2242](https://github.com/mozarkai/optics-framework/pull/2242) (part 1 of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · **Server-sent events in pages already open when Optics attaches**: an Electron app's first window and joined tabs, no reload needed [#2274](https://github.com/mozarkai/optics-framework/pull/2274) (part 2 of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · server-sent events on Android through Appium [#2228](https://github.com/mozarkai/optics-framework/pull/2228) (part of [#2194](https://github.com/mozarkai/optics-framework/issues/2194)) · Windows `optics serve` sessions stop in about 2 s instead of 45 s [#2227](https://github.com/mozarkai/optics-framework/pull/2227) (closes [#2178](https://github.com/mozarkai/optics-framework/issues/2178)) · follow-up fixing four review findings on my merged #2132 [#2229](https://github.com/mozarkai/optics-framework/pull/2229) · `optics dry_run --on` fails a leased device entry that `execute` would refuse [#2234](https://github.com/mozarkai/optics-framework/pull/2234) (part of [#2211](https://github.com/mozarkai/optics-framework/issues/2211)) · a TV's page source hides what a clipping box or transparency hides, matching Assert Visibility [#2235](https://github.com/mozarkai/optics-framework/pull/2235) (approved by a MOZARK reviewer, Dec 24) (part of [#2215](https://github.com/mozarkai/optics-framework/issues/2215)) · Selenium network capture hardening: no leftovers after a failed attach, frame requests reach the right window [#2240](https://github.com/mozarkai/optics-framework/pull/2240) (part of [#2218](https://github.com/mozarkai/optics-framework/issues/2218))
 
 </details>
 
@@ -109,7 +112,7 @@ Times in IST.
 #### Other companies
 
 <details>
-<summary><b>Akon Labs · GitNexus (YC S26)</b> &nbsp;·&nbsp; 4 merged, 1 in review</summary>
+<summary><b>Akon Labs · GitNexus (YC S26)</b> &nbsp;·&nbsp; 4 merged, 4 in review</summary>
 
 **Merged** (times in IST)
 
@@ -120,7 +123,7 @@ Times in IST.
 | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473) | `analyze` no longer hangs on large Java repos. The reporter confirmed it on 5 production codebases: **34+ hours down to about 5 minutes** | Dec 5, 2026 · 9:20 PM |
 | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440) | Made a flaky CI test deterministic | Dec 4, 2026 · 8:21 PM |
 
-**In review:** [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds
+**In review:** [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds · [#4839](https://github.com/abhigyanpatwari/GitNexus/pull/4839) Python dependency links survive extras like `uvicorn[standard]` · [#4840](https://github.com/abhigyanpatwari/GitNexus/pull/4840) Rust `use` groups wrapped over several lines are read · [#4841](https://github.com/abhigyanpatwari/GitNexus/pull/4841) TypeScript type-only imports create cross-repo links
 
 </details>
 
@@ -134,16 +137,18 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>OpenWork (YC S26)</b> &nbsp;·&nbsp; 1 in review</summary>
+<summary><b>OpenWork (YC S26)</b> &nbsp;·&nbsp; 4 in review</summary>
 
-**In review:** [#8222](https://github.com/different-ai/openwork/pull/8222) new sessions start on the calling session's model
+**In review:** [#8222](https://github.com/different-ai/openwork/pull/8222) new sessions start on the calling session's model · [#8682](https://github.com/different-ai/openwork/pull/8682) a `SKILL.md` saved with a byte order mark is listed · [#8683](https://github.com/different-ai/openwork/pull/8683) importing connections keeps disabled ones off · [#8684](https://github.com/different-ai/openwork/pull/8684) a Claude Code import keeps the results of parallel tool calls
 
 **Closed:** [#8132](https://github.com/different-ai/openwork/pull/8132) sign in to remote MCP apps through the v2 chat engine; I closed it after the maintainers' [#8517](https://github.com/different-ai/openwork/pull/8517) shipped the same fix, and checked my sign-in scenarios pass on it
 
 </details>
 
 <details>
-<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 1 merged</summary>
+<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 1 merged, 3 in review</summary>
+
+**In review:** [olm #236](https://github.com/fosrl/olm/pull/236) `--disable-relay` stops sending relay requests (for [#235](https://github.com/fosrl/olm/issues/235)) · [newt #525](https://github.com/fosrl/newt/pull/525) a config sync keeps IPv6 targets · [gerbil #151](https://github.com/fosrl/gerbil/pull/151) relaying recovers after a destination restarts
 
 **Merged:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194)), then approved and merged it (Dec 16, 2026 · 8:05 PM IST)
 
@@ -159,25 +164,27 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>Oh My OpenAgent by Sisyphus Labs (YC W27)</b> &nbsp;·&nbsp; 2 merged</summary>
+<summary><b>Oh My OpenAgent by Sisyphus Labs (YC W27)</b> &nbsp;·&nbsp; 2 merged, 3 in review</summary>
+
+**In review:** [#18069](https://github.com/code-yeongyu/oh-my-openagent/pull/18069) rule globs with braces like `*.{ts,tsx}` apply · [#18070](https://github.com/code-yeongyu/oh-my-openagent/pull/18070) the comment-checker hook no longer crashes when the checker exits early · [#18071](https://github.com/code-yeongyu/oh-my-openagent/pull/18071) glob lists with unindented dashes are read
 
 **Merged:** [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, merged by the maintainer (Dec 13, 2026 · 2:38 PM) · [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh: both of my commits landed on dev, under my name, through the maintainers' [#17531](https://github.com/code-yeongyu/oh-my-openagent/pull/17531) (Dec 21, 2026 · 12:48 PM)
 
 </details>
 
 <details>
-<summary><b>Better Auth</b> &nbsp;·&nbsp; 1 in review</summary>
+<summary><b>Better Auth</b> &nbsp;·&nbsp; 4 in review</summary>
 
-**In review:** [#13580](https://github.com/better-auth/better-auth/pull/13580) SSO now reports a redirect from an OIDC endpoint as `oidc_endpoint_redirect` on runtimes that return an opaque redirect (status 0, no `Location`), for discovery, token, UserInfo and JWKS; part of [#12914](https://github.com/better-auth/better-auth/issues/12914)
+**In review:** [#13580](https://github.com/better-auth/better-auth/pull/13580) SSO now reports a redirect from an OIDC endpoint as `oidc_endpoint_redirect` on runtimes that return an opaque redirect (status 0, no `Location`), for discovery, token, UserInfo and JWKS; part of [#12914](https://github.com/better-auth/better-auth/issues/12914) · [#13663](https://github.com/better-auth/better-auth/pull/13663) the session shows a verified email right after the verify link · [#13664](https://github.com/better-auth/better-auth/pull/13664) the session shows the new phone number after a change · [#13665](https://github.com/better-auth/better-auth/pull/13665) Railway login passes the documented `prompt` option
 
 </details>
 
 <details>
-<summary><b>microsandbox</b> &nbsp;·&nbsp; 1 in review</summary>
+<summary><b>microsandbox</b> &nbsp;·&nbsp; 4 in review</summary>
 
 Local-first microVM runtime in Rust.
 
-**In review:** [#2479](https://github.com/superradcompany/microsandbox/pull/2479) `--net-rule` domain targets now accept `*` and `?` inside a label, such as `api-*.example.com`, closing [#2444](https://github.com/superradcompany/microsandbox/issues/2444)
+**In review:** [#2479](https://github.com/superradcompany/microsandbox/pull/2479) `--net-rule` domain targets now accept `*` and `?` inside a label, such as `api-*.example.com`, closing [#2444](https://github.com/superradcompany/microsandbox/issues/2444) · [#2521](https://github.com/superradcompany/microsandbox/pull/2521) `msb load` keeps the image name of a BuildKit archive · [#2522](https://github.com/superradcompany/microsandbox/pull/2522) DNS over TCP recovers after the resolver closes an idle connection · [#2523](https://github.com/superradcompany/microsandbox/pull/2523) images with a hard link to a symlink load
 
 </details>
 
@@ -189,9 +196,37 @@ Local-first microVM runtime in Rust.
 </details>
 
 <details>
-<summary><b>Payload (YC S22)</b> &nbsp;·&nbsp; 1 in progress</summary>
+<summary><b>Payload (YC S22)</b> &nbsp;·&nbsp; 3 in progress</summary>
 
-**In progress:** [#20431](https://github.com/payloadcms/payload/pull/20431) the mobile nav close button gets an accessible name and a visible focus ring (opened Dec 11, 2026 · 11:23 AM)
+**In progress:** [#20431](https://github.com/payloadcms/payload/pull/20431) the mobile nav close button gets an accessible name and a visible focus ring (opened Dec 11, 2026 · 11:23 AM) · [#20785](https://github.com/payloadcms/payload/pull/20785) (main) and [#20786](https://github.com/payloadcms/payload/pull/20786) (3.x) empty optional email fields are accepted with username login
+
+</details>
+
+<details>
+<summary><b>Reflex (YC W23)</b> &nbsp;·&nbsp; 2 in review</summary>
+
+**In review:** [#8557](https://github.com/reflex-dev/reflex/pull/8557) `rx.data_editor` handles empty number, text and date cells (for my issue [#8555](https://github.com/reflex-dev/reflex/issues/8555)) · [#8558](https://github.com/reflex-dev/reflex/pull/8558) upload links work for file names with `#`, `?` or `%` (for my issue [#8556](https://github.com/reflex-dev/reflex/issues/8556))
+
+</details>
+
+<details>
+<summary><b>DeepEval by Confident AI (YC W25)</b> &nbsp;·&nbsp; 2 in review</summary>
+
+**In review:** [#4401](https://github.com/confident-ai/deepeval/pull/4401) `link-ci` on Windows writes forward-slash test paths into the workflow · [#4402](https://github.com/confident-ai/deepeval/pull/4402) `link-ci` on Windows reads a workflow with emoji
+
+</details>
+
+<details>
+<summary><b>LanceDB (YC W22)</b> &nbsp;·&nbsp; 1 in review</summary>
+
+**In review:** [#7645](https://github.com/lancedb/lancedb/pull/7645) the Node client refreshes its login token when `expiresIn` comes back as a numeric string (for my issue [#7644](https://github.com/lancedb/lancedb/issues/7644))
+
+</details>
+
+<details>
+<summary><b>Issues waiting on maintainers</b> &nbsp;·&nbsp; React Email by Resend, OpenLLMetry by Traceloop</summary>
+
+Fixes ready, waiting for the maintainers per their contributing rules: React Email [#4053](https://github.com/resend/react-email/issues/4053) one broken email stops `email dev` from starting · [#4054](https://github.com/resend/react-email/issues/4054) `border-x`/`border-y` produce CSS Gmail and Outlook ignore · [#4055](https://github.com/resend/react-email/issues/4055) hot reload stops after a component is recreated · OpenLLMetry [#5012](https://github.com/traceloop/openllmetry/issues/5012) Cohere v2 streaming crashes the caller's loop in event mode
 
 </details>
 
