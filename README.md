@@ -7,7 +7,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 130 pull requests across 16 companies, 36 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 132 pull requests across 16 companies, 36 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -28,14 +28,14 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 130 pull requests across 16 companies so far: **36 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 132 pull requests across 16 companies so far: **36 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
 | [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 21 | – |
 | [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 5 | 6 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
-| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 5 | 3 | – |
+| [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 5 | 4 | – |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 7 | – |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 6 |
@@ -43,18 +43,18 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [Better Auth](https://github.com/better-auth/better-auth) | – | 4 | – |
 | [microsandbox](https://github.com/superradcompany/microsandbox) | – | 7 | – |
 | [Infisical](https://github.com/Infisical/infisical-mcp-server) (YC W23) | – | 1 | – |
-| [Reflex](https://github.com/reflex-dev/reflex) (YC W23) | – | 5 | – |
+| [Reflex](https://github.com/reflex-dev/reflex) (YC W23) | – | 6 | – |
 | [DeepEval](https://github.com/confident-ai/deepeval) by Confident AI (YC W25) | – | 5 | – |
 | [LanceDB](https://github.com/lancedb/lancedb) (YC W22) | – | 4 | – |
 | [Ollama](https://github.com/ollama/ollama) (YC W21) | – | 3 | – |
 | [Supabase](https://github.com/supabase/supabase) (YC S20) | – | 3 | – |
-| **Total** | **36** | **79** | **6** |
+| **Total** | **36** | **81** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 - **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
 - **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
-- **I find bugs nobody reported.** 61 issues filed: 32 at Optics (21 with my own fix), plus Reflex, LanceDB, Supabase, microsandbox, DeepEval, Oh My OpenAgent, Pangolin, React Email by Resend and OpenLLMetry by Traceloop.
+- **I find bugs nobody reported.** 63 issues filed: 32 at Optics (21 with my own fix), plus Reflex, LanceDB, Supabase, microsandbox, DeepEval, Oh My OpenAgent, Pangolin, React Email by Resend and OpenLLMetry by Traceloop.
 - **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
 - **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
 - **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
@@ -167,9 +167,9 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>Oh My OpenAgent by Sisyphus Labs (YC W27)</b> &nbsp;·&nbsp; 5 merged, 3 in review</summary>
+<summary><b>Oh My OpenAgent by Sisyphus Labs (YC W27)</b> &nbsp;·&nbsp; 5 merged, 4 in review</summary>
 
-**In review:** [#18069](https://github.com/code-yeongyu/oh-my-openagent/pull/18069) rule globs with braces like `*.{ts,tsx}` apply · [#18070](https://github.com/code-yeongyu/oh-my-openagent/pull/18070) the comment-checker hook no longer crashes when the checker exits early · [#18071](https://github.com/code-yeongyu/oh-my-openagent/pull/18071) glob lists with unindented dashes are read
+**In review:** [#18069](https://github.com/code-yeongyu/oh-my-openagent/pull/18069) rule globs with braces like `*.{ts,tsx}` apply · [#18070](https://github.com/code-yeongyu/oh-my-openagent/pull/18070) the comment-checker hook no longer crashes when the checker exits early · [#18071](https://github.com/code-yeongyu/oh-my-openagent/pull/18071) glob lists with unindented dashes are read · [#18304](https://github.com/code-yeongyu/oh-my-openagent/pull/18304) hook output keeps Korean, Hindi and emoji characters split across two chunks (for my issue [#18303](https://github.com/code-yeongyu/oh-my-openagent/issues/18303))
 
 **Merged:** [#18190](https://github.com/code-yeongyu/oh-my-openagent/pull/18190) a fallback model's `:max` level is read (Dec 30, 2026 · 8:00 AM) · [#18193](https://github.com/code-yeongyu/oh-my-openagent/pull/18193) a one-line hashline replacement is written as it was sent (Dec 30, 2026 · 5:23 AM) · [#18188](https://github.com/code-yeongyu/oh-my-openagent/pull/18188) a one-line edit inside a replaced range is refused instead of corrupting the file (Dec 30, 2026 · 3:51 AM) · [#16535](https://github.com/code-yeongyu/oh-my-openagent/pull/16535) add and remove repository collaborators from the GitHub skill, merged by the maintainer (Dec 13, 2026 · 2:38 PM) · [#16545](https://github.com/code-yeongyu/oh-my-openagent/pull/16545) stop the gh CLI reminder firing on commands the skill leaves to gh: both of my commits landed on dev, under my name, through the maintainers' [#17531](https://github.com/code-yeongyu/oh-my-openagent/pull/17531) (Dec 21, 2026 · 12:48 PM)
 
@@ -206,9 +206,9 @@ Local-first microVM runtime in Rust.
 </details>
 
 <details>
-<summary><b>Reflex (YC W23)</b> &nbsp;·&nbsp; 5 in review</summary>
+<summary><b>Reflex (YC W23)</b> &nbsp;·&nbsp; 6 in review</summary>
 
-**In review:** [#8584](https://github.com/reflex-dev/reflex/pull/8584) every hosting `apps` command uses `--app-name` over the app ID in `cloud.yml` · [#8586](https://github.com/reflex-dev/reflex/pull/8586) deploy goes to the app named with `--app-name` · [#8588](https://github.com/reflex-dev/reflex/pull/8588) deploy uses the machine counts `cloud.yml` sets for each region · [#8557](https://github.com/reflex-dev/reflex/pull/8557) `rx.data_editor` handles empty number, text and date cells (for my issue [#8555](https://github.com/reflex-dev/reflex/issues/8555)) · [#8558](https://github.com/reflex-dev/reflex/pull/8558) upload links work for file names with `#`, `?` or `%` (for my issue [#8556](https://github.com/reflex-dev/reflex/issues/8556))
+**In review:** [#8584](https://github.com/reflex-dev/reflex/pull/8584) every hosting `apps` command uses `--app-name` over the app ID in `cloud.yml` · [#8586](https://github.com/reflex-dev/reflex/pull/8586) deploy goes to the app named with `--app-name` · [#8588](https://github.com/reflex-dev/reflex/pull/8588) deploy uses the machine counts `cloud.yml` sets for each region · [#8557](https://github.com/reflex-dev/reflex/pull/8557) `rx.data_editor` handles empty number, text and date cells (for my issue [#8555](https://github.com/reflex-dev/reflex/issues/8555)) · [#8558](https://github.com/reflex-dev/reflex/pull/8558) upload links work for file names with `#`, `?` or `%` (for my issue [#8556](https://github.com/reflex-dev/reflex/issues/8556)) · [#8601](https://github.com/reflex-dev/reflex/pull/8601) `reflex cloud apps scale --scale-type` scales to the size and regions in `cloud.yml` (for my issue [#8600](https://github.com/reflex-dev/reflex/issues/8600))
 
 </details>
 
