@@ -7,7 +7,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 130 pull requests across 16 companies, 35 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 130 pull requests across 16 companies, 36 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -28,12 +28,12 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 130 pull requests across 16 companies so far: **35 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 130 pull requests across 16 companies so far: **36 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
 | [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 21 | – |
-| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 4 | 7 | – |
+| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 5 | 6 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 5 | 3 | – |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
@@ -48,7 +48,7 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [LanceDB](https://github.com/lancedb/lancedb) (YC W22) | – | 4 | – |
 | [Ollama](https://github.com/ollama/ollama) (YC W21) | – | 3 | – |
 | [Supabase](https://github.com/supabase/supabase) (YC S20) | – | 3 | – |
-| **Total** | **35** | **80** | **6** |
+| **Total** | **36** | **79** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -114,18 +114,19 @@ Times in IST.
 #### Other companies
 
 <details>
-<summary><b>Akon Labs · GitNexus (YC S26)</b> &nbsp;·&nbsp; 4 merged, 7 in review</summary>
+<summary><b>Akon Labs · GitNexus (YC S26)</b> &nbsp;·&nbsp; 5 merged, 6 in review</summary>
 
 **Merged** (times in IST)
 
 | Pull request | What it does | Merged |
 |---|---|---|
+| [#4896](https://github.com/abhigyanpatwari/GitNexus/pull/4896) | Django routes with an empty path (`path('', ...)`) are indexed instead of skipped | Dec 30, 2026 · 7:25 PM |
 | [#4180](https://github.com/abhigyanpatwari/GitNexus/pull/4180) | Semantic search now warns when it skips the exact scan, instead of returning partial results silently | Dec 9, 2026 · 3:30 AM |
 | [#4179](https://github.com/abhigyanpatwari/GitNexus/pull/4179) | Large graph downloads no longer fail at a fixed 120 s; they time out only when the stream goes idle. Closed [#4497](https://github.com/abhigyanpatwari/GitNexus/issues/4497); part of [#705](https://github.com/abhigyanpatwari/GitNexus/issues/705) | Dec 8, 2026 · 11:23 PM |
 | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473) | `analyze` no longer hangs on large Java repos. The reporter confirmed it on 5 production codebases: **34+ hours down to about 5 minutes** | Dec 5, 2026 · 9:20 PM |
 | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440) | Made a flaky CI test deterministic | Dec 4, 2026 · 8:21 PM |
 
-**In review:** [#4896](https://github.com/abhigyanpatwari/GitNexus/pull/4896) Django routes with an empty path are indexed · [#4897](https://github.com/abhigyanpatwari/GitNexus/pull/4897) a consumer that lists several topics is linked to every one · [#4898](https://github.com/abhigyanpatwari/GitNexus/pull/4898) Go calls made through an embedded struct field resolve · [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds · [#4839](https://github.com/abhigyanpatwari/GitNexus/pull/4839) Python dependency links survive extras like `uvicorn[standard]` · [#4840](https://github.com/abhigyanpatwari/GitNexus/pull/4840) Rust `use` groups wrapped over several lines are read · [#4841](https://github.com/abhigyanpatwari/GitNexus/pull/4841) TypeScript type-only imports create cross-repo links
+**In review:** [#4897](https://github.com/abhigyanpatwari/GitNexus/pull/4897) a consumer that lists several topics is linked to every one · [#4898](https://github.com/abhigyanpatwari/GitNexus/pull/4898) Go calls made through an embedded struct field resolve · [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds · [#4839](https://github.com/abhigyanpatwari/GitNexus/pull/4839) Python dependency links survive extras like `uvicorn[standard]` · [#4840](https://github.com/abhigyanpatwari/GitNexus/pull/4840) Rust `use` groups wrapped over several lines are read · [#4841](https://github.com/abhigyanpatwari/GitNexus/pull/4841) TypeScript type-only imports create cross-repo links
 
 </details>
 
