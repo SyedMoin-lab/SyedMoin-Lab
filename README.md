@@ -7,7 +7,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 133 pull requests across 16 companies, 36 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 139 pull requests across 19 companies, 36 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -28,7 +28,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 133 pull requests across 16 companies so far: **36 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 139 pull requests across 19 companies so far: **36 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
@@ -48,13 +48,16 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [LanceDB](https://github.com/lancedb/lancedb) (YC W22) | – | 4 | – |
 | [Ollama](https://github.com/ollama/ollama) (YC W21) | – | 3 | – |
 | [Supabase](https://github.com/supabase/supabase) (YC S20) | – | 3 | – |
-| **Total** | **36** | **82** | **6** |
+| [Apache Hamilton](https://github.com/apache/hamilton) by DAGWorks (YC W23) | – | 2 | – |
+| [assistant-ui](https://github.com/assistant-ui/assistant-ui) (YC W25) | – | 2 | – |
+| [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) (YC S23) | – | 2 | – |
+| **Total** | **36** | **88** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 - **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
 - **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
-- **I find bugs nobody reported.** 63 issues filed: 32 at Optics (21 with my own fix), plus Reflex, LanceDB, Supabase, microsandbox, DeepEval, Oh My OpenAgent, Pangolin, React Email by Resend and OpenLLMetry by Traceloop.
+- **I find bugs nobody reported.** 65 issues filed: 32 at Optics (21 with my own fix), plus Reflex, LanceDB, Supabase, microsandbox, DeepEval, Oh My OpenAgent, Pangolin, Apache Hamilton, React Email by Resend and OpenLLMetry by Traceloop.
 - **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
 - **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
 - **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
@@ -237,6 +240,27 @@ Local-first microVM runtime in Rust.
 <summary><b>Supabase (YC S20)</b> &nbsp;·&nbsp; 3 in review</summary>
 
 **In review:** [#56084](https://github.com/supabase/supabase/pull/56084) a replaced column default is dropped before the column type changes · [#56087](https://github.com/supabase/supabase/pull/56087) Studio keeps the cast of an edited default out of the value · [#56089](https://github.com/supabase/supabase/pull/56089) view names are quoted in entity definitions
+
+</details>
+
+<details>
+<summary><b>Apache Hamilton by DAGWorks (YC W23)</b> &nbsp;·&nbsp; 2 in review</summary>
+
+**In review:** [#1950](https://github.com/apache/hamilton/pull/1950) `pipe_input` and `pipe_output` give each step the right values when names or sources repeat (for my issue [#1949](https://github.com/apache/hamilton/issues/1949)) · [#1952](https://github.com/apache/hamilton/pull/1952) `FunctionInputOutputTypeChecker` keeps the real error of a failing node (for my issue [#1951](https://github.com/apache/hamilton/issues/1951))
+
+</details>
+
+<details>
+<summary><b>assistant-ui (YC W25)</b> &nbsp;·&nbsp; 2 in review</summary>
+
+**In review:** [#12076](https://github.com/assistant-ui/assistant-ui/pull/12076) the CLI installs components under Yarn Classic · [#12077](https://github.com/assistant-ui/assistant-ui/pull/12077) the CLI's codemods handle large Windows projects
+
+</details>
+
+<details>
+<summary><b>HarnessRouter (YC S23)</b> &nbsp;·&nbsp; 2 in review</summary>
+
+**In review:** [#1107](https://github.com/HarnessRouter/harnessrouter/pull/1107) the gateway returns a Postgres array in a query's answer as a list · [#1108](https://github.com/HarnessRouter/harnessrouter/pull/1108) the gateway refuses a workspace file whose `content_b64` is not base64
 
 </details>
 
