@@ -7,7 +7,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 141 pull requests across 20 companies, 41 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 147 pull requests across 23 companies, 41 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -28,7 +28,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 141 pull requests across 20 companies so far: **41 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 147 pull requests across 23 companies so far: **41 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
@@ -39,7 +39,7 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 7 | – |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 6 |
-| [Pangolin](https://github.com/fosrl) (YC S25) | 2 | 7 | – |
+| [Pangolin](https://github.com/fosrl) (YC S25) | 2 | 8 | – |
 | [Better Auth](https://github.com/better-auth/better-auth) | – | 4 | – |
 | [microsandbox](https://github.com/superradcompany/microsandbox) | – | 7 | – |
 | [Infisical](https://github.com/Infisical/infisical-mcp-server) (YC W23) | – | 1 | – |
@@ -52,13 +52,16 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [assistant-ui](https://github.com/assistant-ui/assistant-ui) (YC W25) | – | 2 | – |
 | [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) (YC S23) | 2 | – | – |
 | [ktx](https://github.com/Kaelio/ktx) by Kaelio (YC X25) | 2 | – | – |
-| **Total** | **41** | **85** | **6** |
+| [c15t](https://github.com/c15t/c15t) by Inth (YC X26) | – | 2 | – |
+| [Rowboat](https://github.com/rowboatlabs/rowboat) by Rowboat Labs (YC S24) | – | 2 | – |
+| [0security](https://github.com/0sec-labs/0security) by 0.security (YC F26) | – | 1 | – |
+| **Total** | **41** | **91** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
 - **Proof, not promises.** Every fix ships with a test that fails without it, and I break the fix on purpose to prove the test catches the bug.
 - **My work holds up in review.** MOZARK's maintainer merged 21 of my Optics PRs in one night (Dec 15, 2026), keeping my tests as he rebased them; 24 of my first 26 Optics PRs are merged and a 25th was folded into a merged one.
-- **I find bugs nobody reported.** 67 issues filed: 32 at Optics (21 with my own fix), plus Reflex, LanceDB, Supabase, microsandbox, DeepEval, Oh My OpenAgent, Pangolin, Apache Hamilton, ktx, React Email by Resend and OpenLLMetry by Traceloop.
+- **I find bugs nobody reported.** 69 issues filed: 32 at Optics (21 with my own fix), plus Reflex, LanceDB, Supabase, microsandbox, DeepEval, Oh My OpenAgent, Pangolin, Apache Hamilton, ktx, c15t, React Email by Resend and OpenLLMetry by Traceloop.
 - **Review makes my work stronger.** On Optics [#2132](https://github.com/mozarkai/optics-framework/pull/2132) a reviewer bot found a crash; I fixed it with a new test the same day (Dec 11, 2026).
 - **Others build around my work.** MOZARK's maintainer assigned me server-sent events ([#1460](https://github.com/mozarkai/optics-framework/issues/1460)) and merged my fix ([#1587](https://github.com/mozarkai/optics-framework/pull/1587)), and another contributor offered to rebase two of his PRs onto mine ([#1812](https://github.com/mozarkai/optics-framework/pull/1812#issuecomment-7621030461)).
 - **I review code too.** Approved a contributor's Optics PR ([#1627](https://github.com/mozarkai/optics-framework/pull/1627#pullrequestreview-6293798996)) after proving his test catches the bug.
@@ -153,9 +156,9 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 2 merged, 7 in review</summary>
+<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 2 merged, 8 in review</summary>
 
-**In review:** [olm #242](https://github.com/fosrl/olm/pull/242) the UDP socket is no longer pinned when the exit node is routed elsewhere, the cause of the tunnel breaking behind Cloudflare WARP (for [#239](https://github.com/fosrl/olm/issues/239)) · [olm #238](https://github.com/fosrl/olm/pull/238) `--tunnel-dns` works in the olm binary · [newt #530](https://github.com/fosrl/newt/pull/530) `--tls-client-ca` works without a client certificate · [gerbil #154](https://github.com/fosrl/gerbil/pull/154) local overrides are read from the flag and the environment · [cli #228](https://github.com/fosrl/cli/pull/228) an error status with an empty body is reported as an error · [olm #236](https://github.com/fosrl/olm/pull/236) `--disable-relay` stops sending relay requests (for [#235](https://github.com/fosrl/olm/issues/235)) · [newt #525](https://github.com/fosrl/newt/pull/525) a config sync keeps IPv6 targets
+**In review:** [pangolin #4437](https://github.com/fosrl/pangolin/pull/4437) error pages show the current theme mode (for [#4434](https://github.com/fosrl/pangolin/issues/4434)) · [olm #242](https://github.com/fosrl/olm/pull/242) the UDP socket is no longer pinned when the exit node is routed elsewhere, the cause of the tunnel breaking behind Cloudflare WARP (for [#239](https://github.com/fosrl/olm/issues/239)) · [olm #238](https://github.com/fosrl/olm/pull/238) `--tunnel-dns` works in the olm binary · [newt #530](https://github.com/fosrl/newt/pull/530) `--tls-client-ca` works without a client certificate · [gerbil #154](https://github.com/fosrl/gerbil/pull/154) local overrides are read from the flag and the environment · [cli #228](https://github.com/fosrl/cli/pull/228) an error status with an empty body is reported as an error · [olm #236](https://github.com/fosrl/olm/pull/236) `--disable-relay` stops sending relay requests (for [#235](https://github.com/fosrl/olm/issues/235)) · [newt #525](https://github.com/fosrl/newt/pull/525) a config sync keeps IPv6 targets
 
 **Merged:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194)), then approved and merged it (Dec 16, 2026 · 8:05 PM IST) · [gerbil #151](https://github.com/fosrl/gerbil/pull/151) relaying recovers after a destination restarts (Dec 31, 2026 · 9:11 PM IST)
 
@@ -269,6 +272,27 @@ Local-first microVM runtime in Rust.
 <summary><b>ktx by Kaelio (YC X25)</b> &nbsp;·&nbsp; 2 merged</summary>
 
 **Merged:** [#554](https://github.com/Kaelio/ktx/pull/554) `ktx ingest` finds changed source files in folders on Windows (for my issue [#552](https://github.com/Kaelio/ktx/issues/552); Jan 1, 2027 · 12:24 AM IST) · [#556](https://github.com/Kaelio/ktx/pull/556) dbt refs with a project or a version, like `ref('platform', 'dim_customers')`, resolve to the right table (for my issue [#553](https://github.com/Kaelio/ktx/issues/553); Jan 1, 2027 · 12:36 AM IST)
+
+</details>
+
+<details>
+<summary><b>c15t by Inth (YC X26)</b> &nbsp;·&nbsp; 2 in review</summary>
+
+**In review:** [#1771](https://github.com/c15t/c15t/pull/1771) `/init` still answers when the vendor list cache is down (for my issue [#1769](https://github.com/c15t/c15t/issues/1769)) · [#1772](https://github.com/c15t/c15t/pull/1772) the packages build on Windows (for my issue [#1770](https://github.com/c15t/c15t/issues/1770))
+
+</details>
+
+<details>
+<summary><b>Rowboat by Rowboat Labs (YC S24)</b> &nbsp;·&nbsp; 2 in review</summary>
+
+**In review:** [#1947](https://github.com/rowboatlabs/rowboat/pull/1947) editing a CSV file keeps untouched cells as written, instead of turning them into dates · [#1948](https://github.com/rowboatlabs/rowboat/pull/1948) a meeting moved after its reminder gets a new reminder
+
+</details>
+
+<details>
+<summary><b>0security by 0.security (YC F26)</b> &nbsp;·&nbsp; 1 in review</summary>
+
+**In review:** [#1757](https://github.com/0sec-labs/0security/pull/1757) curl imports read grouped short options like `-sX PUT` the way curl does
 
 </details>
 
