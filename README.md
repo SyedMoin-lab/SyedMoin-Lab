@@ -7,7 +7,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 132 pull requests across 16 companies, 36 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 133 pull requests across 16 companies, 36 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -28,7 +28,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 132 pull requests across 16 companies so far: **36 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 133 pull requests across 16 companies so far: **36 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
@@ -39,7 +39,7 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 7 | – |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 6 |
-| [Pangolin](https://github.com/fosrl) (YC S25) | 1 | 7 | – |
+| [Pangolin](https://github.com/fosrl) (YC S25) | 1 | 8 | – |
 | [Better Auth](https://github.com/better-auth/better-auth) | – | 4 | – |
 | [microsandbox](https://github.com/superradcompany/microsandbox) | – | 7 | – |
 | [Infisical](https://github.com/Infisical/infisical-mcp-server) (YC W23) | – | 1 | – |
@@ -48,7 +48,7 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [LanceDB](https://github.com/lancedb/lancedb) (YC W22) | – | 4 | – |
 | [Ollama](https://github.com/ollama/ollama) (YC W21) | – | 3 | – |
 | [Supabase](https://github.com/supabase/supabase) (YC S20) | – | 3 | – |
-| **Total** | **36** | **81** | **6** |
+| **Total** | **36** | **82** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -149,9 +149,9 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 1 merged, 7 in review</summary>
+<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 1 merged, 8 in review</summary>
 
-**In review:** [olm #238](https://github.com/fosrl/olm/pull/238) `--tunnel-dns` works in the olm binary · [newt #530](https://github.com/fosrl/newt/pull/530) `--tls-client-ca` works without a client certificate · [gerbil #154](https://github.com/fosrl/gerbil/pull/154) local overrides are read from the flag and the environment · [cli #228](https://github.com/fosrl/cli/pull/228) an error status with an empty body is reported as an error · [olm #236](https://github.com/fosrl/olm/pull/236) `--disable-relay` stops sending relay requests (for [#235](https://github.com/fosrl/olm/issues/235)) · [newt #525](https://github.com/fosrl/newt/pull/525) a config sync keeps IPv6 targets · [gerbil #151](https://github.com/fosrl/gerbil/pull/151) relaying recovers after a destination restarts
+**In review:** [olm #242](https://github.com/fosrl/olm/pull/242) the tunnel works behind Cloudflare WARP again: the UDP socket is no longer pinned when the exit node is routed elsewhere (for [#239](https://github.com/fosrl/olm/issues/239)) · [olm #238](https://github.com/fosrl/olm/pull/238) `--tunnel-dns` works in the olm binary · [newt #530](https://github.com/fosrl/newt/pull/530) `--tls-client-ca` works without a client certificate · [gerbil #154](https://github.com/fosrl/gerbil/pull/154) local overrides are read from the flag and the environment · [cli #228](https://github.com/fosrl/cli/pull/228) an error status with an empty body is reported as an error · [olm #236](https://github.com/fosrl/olm/pull/236) `--disable-relay` stops sending relay requests (for [#235](https://github.com/fosrl/olm/issues/235)) · [newt #525](https://github.com/fosrl/newt/pull/525) a config sync keeps IPv6 targets · [gerbil #151](https://github.com/fosrl/gerbil/pull/151) relaying recovers after a destination restarts
 
 **Merged:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194)), then approved and merged it (Dec 16, 2026 · 8:05 PM IST)
 
