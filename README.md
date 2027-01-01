@@ -40,7 +40,7 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
 | [OpenWork](https://github.com/different-ai/openwork) (YC S26) | – | 7 | – |
 | [Payload](https://github.com/payloadcms/payload) (YC S22) | – | – | 6 |
-| [Pangolin](https://github.com/fosrl) (YC S25) | 2 | 8 | – |
+| [Pangolin](https://github.com/fosrl) (YC S25) | 2 | 7 | – |
 | [Better Auth](https://github.com/better-auth/better-auth) | – | 4 | – |
 | [microsandbox](https://github.com/superradcompany/microsandbox) | – | 7 | – |
 | [Infisical](https://github.com/Infisical/infisical-mcp-server) (YC W23) | – | 1 | – |
@@ -56,7 +56,7 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [c15t](https://github.com/c15t/c15t) by Inth (YC X26) | – | 2 | – |
 | [Rowboat](https://github.com/rowboatlabs/rowboat) by Rowboat Labs (YC S24) | – | 2 | – |
 | [0security](https://github.com/0sec-labs/0security) by 0.security (YC F26) | – | 1 | – |
-| **Total** | **41** | **92** | **6** |
+| **Total** | **41** | **91** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -157,13 +157,13 @@ Times in IST.
 </details>
 
 <details>
-<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 2 merged, 8 in review</summary>
+<summary><b>Pangolin (YC S25)</b> &nbsp;·&nbsp; 2 merged, 7 in review</summary>
 
-**In review:** [pangolin #4437](https://github.com/fosrl/pangolin/pull/4437) error pages show the current theme mode (for [#4434](https://github.com/fosrl/pangolin/issues/4434)) · [olm #242](https://github.com/fosrl/olm/pull/242) the UDP socket is no longer pinned when the exit node is routed elsewhere, the cause of the tunnel breaking behind Cloudflare WARP (for [#239](https://github.com/fosrl/olm/issues/239)) · [olm #238](https://github.com/fosrl/olm/pull/238) `--tunnel-dns` works in the olm binary · [newt #530](https://github.com/fosrl/newt/pull/530) `--tls-client-ca` works without a client certificate · [gerbil #154](https://github.com/fosrl/gerbil/pull/154) local overrides are read from the flag and the environment · [cli #228](https://github.com/fosrl/cli/pull/228) an error status with an empty body is reported as an error · [olm #236](https://github.com/fosrl/olm/pull/236) `--disable-relay` stops sending relay requests (for [#235](https://github.com/fosrl/olm/issues/235)) · [newt #525](https://github.com/fosrl/newt/pull/525) a config sync keeps IPv6 targets
+**In review:** [pangolin #4437](https://github.com/fosrl/pangolin/pull/4437) error pages show the current theme mode (for [#4434](https://github.com/fosrl/pangolin/issues/4434)) · [olm #242](https://github.com/fosrl/olm/pull/242) the UDP socket is no longer pinned when the exit node is routed elsewhere, the cause of the tunnel breaking behind Cloudflare WARP (for [#239](https://github.com/fosrl/olm/issues/239)) · [olm #238](https://github.com/fosrl/olm/pull/238) `--tunnel-dns` works in the olm binary · [newt #530](https://github.com/fosrl/newt/pull/530) `--tls-client-ca` works without a client certificate· [cli #228](https://github.com/fosrl/cli/pull/228) an error status with an empty body is reported as an error · [olm #236](https://github.com/fosrl/olm/pull/236) `--disable-relay` stops sending relay requests (for [#235](https://github.com/fosrl/olm/issues/235)) · [newt #525](https://github.com/fosrl/newt/pull/525) a config sync keeps IPv6 targets
 
 **Merged:** [cli #217](https://github.com/fosrl/cli/pull/217) a non-JSON reply (an HTML 404 or 502 from a proxy) now names the HTTP status instead of "failed to unmarshal response"; the maintainer assigned me the issue ([#194](https://github.com/fosrl/cli/issues/194)), then approved and merged it (Dec 16, 2026 · 8:05 PM IST) · [gerbil #151](https://github.com/fosrl/gerbil/pull/151) relaying recovers after a destination restarts (Dec 31, 2026 · 9:11 PM IST)
 
-**Closed:** [newt #511](https://github.com/fosrl/newt/pull/511) checked a malformed server key once, before teardown, reworked twice with the issue's reporter in review; the maintainer had already fixed [#507](https://github.com/fosrl/newt/issues/507) locally and pushed his own commit, thanking me for the PR
+**Closed:** [gerbil #154](https://github.com/fosrl/gerbil/pull/154) closed by the maintainer without merging (Dec 31, 2026) · [newt #511](https://github.com/fosrl/newt/pull/511) checked a malformed server key once, before teardown, reworked twice with the issue's reporter in review; the maintainer had already fixed [#507](https://github.com/fosrl/newt/issues/507) locally and pushed his own commit, thanking me for the PR
 
 </details>
 
