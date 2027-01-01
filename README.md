@@ -1,4 +1,5 @@
 <!-- banner -->
+<a href="https://syedmoinuddin.com"><img src="./dev-stack-2027.gif" width="100%" alt="My dev stack for 2027: Claude, Wispr Flow, shadcn/ui, Cortexcn, Codex, Grok, GitHub, AWS, Cloudflare and ElevenLabs, written in TypeScript, Python and Go"></a>
 
 # Syed Moinuddin
 
