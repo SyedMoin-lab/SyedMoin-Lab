@@ -8,7 +8,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 147 pull requests across 23 companies, 41 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 148 pull requests across 23 companies, 41 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -29,12 +29,12 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 147 pull requests across 23 companies so far: **41 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 148 pull requests across 23 companies so far: **41 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
 | [MOZARK · Optics Framework](https://github.com/mozarkai/optics-framework) | 25 | 21 | – |
-| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 5 | 6 | – |
+| [Akon Labs · GitNexus](https://github.com/abhigyanpatwari/GitNexus) (YC S26) | 5 | 7 | – |
 | [PostHog](https://github.com/PostHog/posthog) (YC W20) | – | 1 | – |
 | [Oh My OpenAgent](https://github.com/code-yeongyu/oh-my-openagent) by Sisyphus Labs (YC W27) | 5 | 4 | – |
 | [SigNoz](https://github.com/SigNoz/signoz) (YC W21) | – | 2 | – |
@@ -56,7 +56,7 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [c15t](https://github.com/c15t/c15t) by Inth (YC X26) | – | 2 | – |
 | [Rowboat](https://github.com/rowboatlabs/rowboat) by Rowboat Labs (YC S24) | – | 2 | – |
 | [0security](https://github.com/0sec-labs/0security) by 0.security (YC F26) | – | 1 | – |
-| **Total** | **41** | **91** | **6** |
+| **Total** | **41** | **92** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -122,7 +122,7 @@ Times in IST.
 #### Other companies
 
 <details>
-<summary><b>Akon Labs · GitNexus (YC S26)</b> &nbsp;·&nbsp; 5 merged, 6 in review</summary>
+<summary><b>Akon Labs · GitNexus (YC S26)</b> &nbsp;·&nbsp; 5 merged, 7 in review</summary>
 
 **Merged** (times in IST)
 
@@ -134,7 +134,7 @@ Times in IST.
 | [#4473](https://github.com/abhigyanpatwari/GitNexus/pull/4473) | `analyze` no longer hangs on large Java repos. The reporter confirmed it on 5 production codebases: **34+ hours down to about 5 minutes** | Dec 5, 2026 · 9:20 PM |
 | [#4440](https://github.com/abhigyanpatwari/GitNexus/pull/4440) | Made a flaky CI test deterministic | Dec 4, 2026 · 8:21 PM |
 
-**In review:** [#4897](https://github.com/abhigyanpatwari/GitNexus/pull/4897) a consumer that lists several topics is linked to every one · [#4898](https://github.com/abhigyanpatwari/GitNexus/pull/4898) Go calls made through an embedded struct field resolve · [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds · [#4839](https://github.com/abhigyanpatwari/GitNexus/pull/4839) Python dependency links survive extras like `uvicorn[standard]` · [#4840](https://github.com/abhigyanpatwari/GitNexus/pull/4840) Rust `use` groups wrapped over several lines are read · [#4841](https://github.com/abhigyanpatwari/GitNexus/pull/4841) TypeScript type-only imports create cross-repo links
+**In review:** [#4948](https://github.com/abhigyanpatwari/GitNexus/pull/4948) the `proxy.ts` file of Next.js 16 is linked to its routes, like `middleware.ts` · [#4897](https://github.com/abhigyanpatwari/GitNexus/pull/4897) a consumer that lists several topics is linked to every one · [#4898](https://github.com/abhigyanpatwari/GitNexus/pull/4898) Go calls made through an embedded struct field resolve · [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds · [#4839](https://github.com/abhigyanpatwari/GitNexus/pull/4839) Python dependency links survive extras like `uvicorn[standard]` · [#4840](https://github.com/abhigyanpatwari/GitNexus/pull/4840) Rust `use` groups wrapped over several lines are read · [#4841](https://github.com/abhigyanpatwari/GitNexus/pull/4841) TypeScript type-only imports create cross-repo links
 
 </details>
 
@@ -265,7 +265,7 @@ Local-first microVM runtime in Rust.
 <details>
 <summary><b>HarnessRouter (YC S23)</b> &nbsp;·&nbsp; 2 merged</summary>
 
-**Merged** (both Dec 31, 2026 · 8:39 PM IST)**:** [#1107](https://github.com/HarnessRouter/harnessrouter/pull/1107) the gateway returns a Postgres array in a query's answer as a list · [#1108](https://github.com/HarnessRouter/harnessrouter/pull/1108) the gateway refuses a workspace file whose `content_b64` is not base64
+**Merged** (both Dec 31, 2026 · 8:39 PM IST, released in v0.47.24)**:** [#1107](https://github.com/HarnessRouter/harnessrouter/pull/1107) the gateway returns a Postgres array in a query's answer as a list · [#1108](https://github.com/HarnessRouter/harnessrouter/pull/1108) the gateway refuses a workspace file whose `content_b64` is not base64
 
 </details>
 
