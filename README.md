@@ -249,7 +249,7 @@ Local-first microVM runtime in Rust.
 </details>
 
 <details>
-<summary><b>Apache Hamilton by DAGWorks (YC W23)</b> &nbsp;·&nbsp; 2 in review</summary>
+<summary><b>Apache Hamilton by DAGWorks (YC W23)</b> &nbsp;·&nbsp; 2 in review, both approved</summary>
 
 **In review:** [#1950](https://github.com/apache/hamilton/pull/1950) `pipe_input` and `pipe_output` give each step the right values when names or sources repeat (for my issue [#1949](https://github.com/apache/hamilton/issues/1949)) · [#1952](https://github.com/apache/hamilton/pull/1952) `FunctionInputOutputTypeChecker` keeps the real error of a failing node (for my issue [#1951](https://github.com/apache/hamilton/issues/1951))
 
