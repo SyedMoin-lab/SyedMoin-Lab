@@ -136,7 +136,7 @@ Times in IST.
 
 **In review:** [#4948](https://github.com/abhigyanpatwari/GitNexus/pull/4948) the `proxy.ts` file of Next.js 16 is linked to its routes, like `middleware.ts` · [#4898](https://github.com/abhigyanpatwari/GitNexus/pull/4898) Go calls made through an embedded struct field resolve · [#4470](https://github.com/abhigyanpatwari/GitNexus/pull/4470) progress reports and a named timeout for long Move builds
 
-**Closed** in a maintainer's sweep of open `group` PRs on Jan 2, 2027: [#4897](https://github.com/abhigyanpatwari/GitNexus/pull/4897) · [#4839](https://github.com/abhigyanpatwari/GitNexus/pull/4839) · [#4840](https://github.com/abhigyanpatwari/GitNexus/pull/4840) · [#4841](https://github.com/abhigyanpatwari/GitNexus/pull/4841)
+**Folded into the maintainer's combined PR [#5053](https://github.com/abhigyanpatwari/GitNexus/pull/5053)** (Jan 2, 2027), which carries these commits and credits them: [#4897](https://github.com/abhigyanpatwari/GitNexus/pull/4897) · [#4839](https://github.com/abhigyanpatwari/GitNexus/pull/4839) · [#4840](https://github.com/abhigyanpatwari/GitNexus/pull/4840) · [#4841](https://github.com/abhigyanpatwari/GitNexus/pull/4841)
 
 </details>
 
