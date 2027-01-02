@@ -8,7 +8,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 **Right now**
 
 - Building AI agents and the full-stack products around them: retrieval, tool use, evals, voice, and the dashboards people run them from
-- Contributing to open source: 148 pull requests across 23 companies, 42 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
+- Contributing to open source: 149 pull requests across 23 companies, 42 merged. Most are in MOZARK's [Optics Framework](https://github.com/mozarkai/optics-framework), where I'm #3 of 62 contributors
 - Designing [Cortexcn](https://ui.cortexcn.dev), my UI library in the shadcn/ui directory: 17 website templates and 9 dashboard kits
 
 <samp>[syedmoinuddin.com](https://syedmoinuddin.com) · [linkedin](https://www.linkedin.com/in/syed-moinuddin106/) · [email](mailto:syedmoinuddin106@gmail.com) · [cortexcn](https://ui.cortexcn.dev)</samp>
@@ -29,7 +29,7 @@ I build AI products end to end, from Bengaluru: the agents and LLM systems at th
 
 ### Open source
 
-I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 148 pull requests across 23 companies so far: **42 merged**.
+I join codebases I've never seen, find what's broken, and ship fixes that maintainers merge. 149 pull requests across 23 companies so far: **42 merged**.
 
 | Company | Merged | In review | In progress |
 |---|:-:|:-:|:-:|
@@ -55,8 +55,8 @@ I join codebases I've never seen, find what's broken, and ship fixes that mainta
 | [ktx](https://github.com/Kaelio/ktx) by Kaelio (YC X25) | 2 | – | – |
 | [c15t](https://github.com/c15t/c15t) by Inth (YC X26) | – | 2 | – |
 | [Rowboat](https://github.com/rowboatlabs/rowboat) by Rowboat Labs (YC S24) | – | 2 | – |
-| [0security](https://github.com/0sec-labs/0security) by 0.security (YC F26) | 1 | – | – |
-| **Total** | **42** | **86** | **6** |
+| [0security](https://github.com/0sec-labs/0security) by 0.security (YC F26) | 1 | 1 | – |
+| **Total** | **42** | **87** | **6** |
 
 **How I work:** read the code before changing it, write a test that fails on `main`, fix it, then break the fix on purpose to prove the test catches it.
 
@@ -293,9 +293,11 @@ Local-first microVM runtime in Rust.
 </details>
 
 <details>
-<summary><b>0security by 0.security (YC F26)</b> &nbsp;·&nbsp; 1 merged</summary>
+<summary><b>0security by 0.security (YC F26)</b> &nbsp;·&nbsp; 1 merged, 1 in review</summary>
 
 **Merged:** [#1757](https://github.com/0sec-labs/0security/pull/1757) curl imports read grouped short options like `-sX PUT` the way curl does (Jan 2, 2027 · 2:37 PM IST)
+
+**In review:** [#1777](https://github.com/0sec-labs/0security/pull/1777) folders named `Icon` are no longer skipped because of the macOS `Icon\r` rule in `.gitignore`
 
 </details>
 
